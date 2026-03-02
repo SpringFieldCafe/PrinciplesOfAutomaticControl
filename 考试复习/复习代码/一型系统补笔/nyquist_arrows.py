@@ -6,3 +6,4 @@ sns.set_theme(style='white',font='Microsoft YaHei')
 p.rcParams.update({'font.family':'Microsoft YaHei','font.size':13,'text.color':'#183249'})
 f,axs=p.subplots(1,2,figsize=(12,6))
 f.subplots_adjust(top=.78,bottom=.12,wspace=.12,left=.03,right=.97)
+r='#df531f';b='#007783';g='#8798aa';c=-8/9
