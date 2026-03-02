@@ -3,3 +3,4 @@ OUT = Path(__file__).resolve().parent
 import numpy as np, matplotlib.pyplot as p
 import seaborn as sns
 sns.set_theme(style='white',font='Microsoft YaHei')
+p.rcParams.update({'font.family':'Microsoft YaHei','font.size':13,'text.color':'#183249'})
