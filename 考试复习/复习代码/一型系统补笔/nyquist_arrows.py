@@ -4,3 +4,4 @@ import numpy as np, matplotlib.pyplot as p
 import seaborn as sns
 sns.set_theme(style='white',font='Microsoft YaHei')
 p.rcParams.update({'font.family':'Microsoft YaHei','font.size':13,'text.color':'#183249'})
+f,axs=p.subplots(1,2,figsize=(12,6))
