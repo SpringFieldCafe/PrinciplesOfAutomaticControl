@@ -7,3 +7,4 @@ p.rcParams.update({'font.family':'Microsoft YaHei','font.size':13,'text.color':'
 f,axs=p.subplots(1,2,figsize=(12,6))
 f.subplots_adjust(top=.78,bottom=.12,wspace=.12,left=.03,right=.97)
 r='#df531f';b='#007783';g='#8798aa';c=-8/9
+f.text(.05,.91,'Ⅰ 型系统的补笔',fontsize=21,weight='bold')
