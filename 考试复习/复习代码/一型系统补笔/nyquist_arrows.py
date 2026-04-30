@@ -17,3 +17,4 @@ for i,a in enumerate(axs):
  e=10/3/R
  z=L(e*np.exp(1j*np.linspace(-np.pi/2,np.pi/2,5000)))
  w=L(1j*np.geomspace(e,1000,5000))
+ a.axis('off');a.set_aspect('equal')
