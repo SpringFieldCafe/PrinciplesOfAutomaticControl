@@ -19,3 +19,4 @@ for i,a in enumerate(axs):
  w=L(1j*np.geomspace(e,1000,5000))
  a.axis('off');a.set_aspect('equal')
  a.axvline(c,color=g,ls='--')
+ sns.lineplot(ax=a,x=z.real,y=z.imag,sort=False,estimator=None,color=r,lw=3)
