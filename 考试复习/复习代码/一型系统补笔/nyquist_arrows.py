@@ -15,3 +15,4 @@ def arrow(x,y,u,v,col):
 for i,a in enumerate(axs):
  R=[5,150][i]
  e=10/3/R
+ z=L(e*np.exp(1j*np.linspace(-np.pi/2,np.pi/2,5000)))
