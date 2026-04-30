@@ -10,3 +10,4 @@ r='#df531f';b='#007783';g='#8798aa';c=-8/9
 f.text(.05,.91,'Ⅰ 型系统的补笔',fontsize=21,weight='bold')
 f.text(.48,.91,r'$L(s)=250/[s(s+5)(s+15)]$',fontsize=18)
 def L(s):return 250/(s*(s+5)*(s+15))
+def arrow(x,y,u,v,col):
