@@ -14,3 +14,4 @@ def arrow(x,y,u,v,col):
  a.annotate('',(u,v),(x,y),arrowprops=dict(arrowstyle='-|>',color=col,lw=2.5,mutation_scale=20,shrinkA=0,shrinkB=0))
 for i,a in enumerate(axs):
  R=[5,150][i]
+ e=10/3/R
