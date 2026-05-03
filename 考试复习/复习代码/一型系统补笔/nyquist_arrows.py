@@ -29,3 +29,4 @@ for i,a in enumerate(axs):
   a.text(5.2,.25,'Re');a.text(.15,5.45,'Im')
   a.scatter(z[0].real,z[0].imag,color=r)
   a.text(-1.2,4.8,'起点',ha='right',color=r);a.text(-1.2,-5,'终点',ha='right',color=r)
+  for j in [600,2500,4600]:
