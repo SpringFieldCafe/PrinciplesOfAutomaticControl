@@ -24,3 +24,4 @@ for i,a in enumerate(axs):
  a.scatter(z[-1].real,z[-1].imag,color=r,s=60,zorder=5)
  if not i:
   a.set(xlim=(-5.7,6.3),ylim=(-6,6))
+  a.set_title('①  顺时针补右半圆（缩小示意）')
