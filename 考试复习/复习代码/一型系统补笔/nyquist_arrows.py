@@ -32,3 +32,4 @@ for i,a in enumerate(axs):
   for j in [600,2500,4600]:
    h,k=z[j-110],z[j+110];arrow(h.real,h.imag,k.real,k.imag,r)
   arrow(-.825,-3.5,-.78,-2.6,b)
+  a.text(-1.15,1.7,r'$x=-8/9$',ha='right')
