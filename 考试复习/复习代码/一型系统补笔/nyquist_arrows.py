@@ -21,3 +21,4 @@ for i,a in enumerate(axs):
  a.axvline(c,color=g,ls='--')
  sns.lineplot(ax=a,x=z.real,y=z.imag,sort=False,estimator=None,color=r,lw=3)
  sns.lineplot(ax=a,x=w.real,y=w.imag,sort=False,estimator=None,color=b,lw=3)
+ a.scatter(z[-1].real,z[-1].imag,color=r,s=60,zorder=5)
