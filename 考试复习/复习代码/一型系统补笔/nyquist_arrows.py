@@ -25,3 +25,4 @@ for i,a in enumerate(axs):
  if not i:
   a.set(xlim=(-5.7,6.3),ylim=(-6,6))
   a.set_title('①  顺时针补右半圆（缩小示意）')
+  a.axhline(0,color=g,lw=.9,zorder=0);a.axvline(0,color=g,lw=.9,zorder=0)
