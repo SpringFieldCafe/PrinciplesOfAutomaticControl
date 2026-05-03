@@ -20,3 +20,4 @@ for i,a in enumerate(axs):
  a.axis('off');a.set_aspect('equal')
  a.axvline(c,color=g,ls='--')
  sns.lineplot(ax=a,x=z.real,y=z.imag,sort=False,estimator=None,color=r,lw=3)
+ sns.lineplot(ax=a,x=w.real,y=w.imag,sort=False,estimator=None,color=b,lw=3)
