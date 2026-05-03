@@ -26,3 +26,4 @@ for i,a in enumerate(axs):
   a.set(xlim=(-5.7,6.3),ylim=(-6,6))
   a.set_title('①  顺时针补右半圆（缩小示意）')
   a.axhline(0,color=g,lw=.9,zorder=0);a.axvline(0,color=g,lw=.9,zorder=0)
+  a.text(5.2,.25,'Re');a.text(.15,5.45,'Im')
