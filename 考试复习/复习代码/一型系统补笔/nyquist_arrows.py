@@ -38,3 +38,4 @@ for i,a in enumerate(axs):
  else:
   a.set(xlim=(-2.4,2.4),ylim=(-150.9,-147))
   a.set_title('②  放大下端，看箭头怎么接')
+  arrow(1.6,-149.98,.65,-149.991,r);arrow(c,-149.2,c,-148.45,b)
