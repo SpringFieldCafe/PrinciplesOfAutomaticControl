@@ -35,3 +35,4 @@ for i,a in enumerate(axs):
   a.text(-1.15,1.7,r'$x=-8/9$',ha='right')
   a.text(1,1.55,'补笔 180°',color=r)
   a.text(-1.25,-1.6,'正频率支',color=b,ha='right')
+ else:
