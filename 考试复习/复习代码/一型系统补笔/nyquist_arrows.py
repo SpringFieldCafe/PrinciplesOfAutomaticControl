@@ -37,3 +37,4 @@ for i,a in enumerate(axs):
   a.text(-1.25,-1.6,'正频率支',color=b,ha='right')
  else:
   a.set(xlim=(-2.4,2.4),ylim=(-150.9,-147))
+  a.set_title('②  放大下端，看箭头怎么接')
