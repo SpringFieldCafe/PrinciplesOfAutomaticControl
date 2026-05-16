@@ -41,3 +41,4 @@ for i,a in enumerate(axs):
   arrow(1.6,-149.98,.65,-149.991,r);arrow(c,-149.2,c,-148.45,b)
   a.text(.25,-149.71,'补笔向左',color=r)
   a.text(-.71,-148.4,'沿正频率支向上',color=b)
+  a.text(-.71,-148.73,r'$\omega: 0^+\rightarrow+\infty$',color=b)
