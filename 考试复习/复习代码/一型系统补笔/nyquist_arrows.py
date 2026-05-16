@@ -42,3 +42,4 @@ for i,a in enumerate(axs):
   a.text(.25,-149.71,'补笔向左',color=r)
   a.text(-.71,-148.4,'沿正频率支向上',color=b)
   a.text(-.71,-148.73,r'$\omega: 0^+\rightarrow+\infty$',color=b)
+  a.text(c,-150.34,r'$x\approx-8/9$',ha='center')
