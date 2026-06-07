@@ -45,3 +45,4 @@ for i,a in enumerate(axs):
   a.text(c,-150.34,r'$x\approx-8/9$',ha='center')
   a.text(-1.08,-147.4,'渐近线',ha='right',color=g)
 f.text(.5,.04,'橙色为补笔，青色为正频率支。右图取更大的半径，只显示下端附近。',ha='center')
+f.savefig(OUT / 'nyquist_arrows.png',dpi=180)
