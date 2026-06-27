@@ -5,3 +5,4 @@ sns.set_theme(style="whitegrid",font="Microsoft YaHei",rc={"axes.unicode_minus":
 fig,axs=plt.subplots(1,2,figsize=(12,6))
 fig.subplots_adjust(left=.075,right=.97,bottom=.14,top=.78,wspace=.26)
 ink='#20374d'; blue='#007e88'; red='#c55426'
+fig.text(.064,.91,'奈奎斯特曲线   /   正频率支',fontsize=21,color=ink,weight='bold')
