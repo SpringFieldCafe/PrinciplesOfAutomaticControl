@@ -12,3 +12,4 @@ def z(w):
  return 250/(s*(s+5)*(s+15))
 w=np.geomspace(.1,1e5,5000)
 for i,a in enumerate(axs):
+ a.set_title(['01    低频端沿虚部负方向无限延伸','02    高频端从第二象限趋近原点'][i],loc='left',pad=15,color=ink)
