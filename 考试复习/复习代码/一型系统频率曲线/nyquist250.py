@@ -11,3 +11,4 @@ def z(w):
  s=1j*w
  return 250/(s*(s+5)*(s+15))
 w=np.geomspace(.1,1e5,5000)
+for i,a in enumerate(axs):
