@@ -8,3 +8,4 @@ ink='#20374d'; blue='#007e88'; red='#c55426'
 fig.text(.064,.91,'奈奎斯特曲线   /   正频率支',fontsize=21,color=ink,weight='bold')
 fig.text(.61,.91,r'$L(s)=250\,/\,[s(s+5)(s+15)]$',fontsize=17,color=ink)
 def z(w):
+ s=1j*w
