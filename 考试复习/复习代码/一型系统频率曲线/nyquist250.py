@@ -13,3 +13,4 @@ def z(w):
 w=np.geomspace(.1,1e5,5000)
 for i,a in enumerate(axs):
  a.set_title(['01    低频端沿虚部负方向无限延伸','02    高频端从第二象限趋近原点'][i],loc='left',pad=15,color=ink)
+ a.set(xlim=[(-1.1,.15),(-.19,.03)][i],ylim=[(-3.5,.55),(-.065,.095)][i],xlabel='Re',ylabel='Im')
