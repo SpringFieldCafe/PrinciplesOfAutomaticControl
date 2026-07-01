@@ -22,3 +22,4 @@ for i,a in enumerate(axs):
  sns.despine(ax=a,left=True,bottom=True)
 a,b=axs
 a.axvline(-8/9,ls='--',color=red,lw=1.6)
+a.text(-.85,.24,r'$\mathrm{Re}=-8/9$',color=red)
