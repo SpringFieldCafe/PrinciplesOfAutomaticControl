@@ -16,3 +16,4 @@ for i,a in enumerate(axs):
  a.set(xlim=[(-1.1,.15),(-.19,.03)][i],ylim=[(-3.5,.55),(-.065,.095)][i],xlabel='Re',ylabel='Im')
  a.grid(color='#eaf0f3')
  for f in (a.axhline,a.axvline):f(0,color=ink,lw=1)
+ sns.lineplot(x=z(w).real,y=z(w).imag,sort=False,estimator=None,ax=a,color=blue,lw=3)
