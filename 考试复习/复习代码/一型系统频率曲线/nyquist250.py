@@ -21,3 +21,4 @@ for i,a in enumerate(axs):
   a.annotate('',(z(u).real,z(u).imag),(z(v).real,z(v).imag),arrowprops=dict(arrowstyle='-|>',color=blue,mutation_scale=19,lw=2,shrinkA=0,shrinkB=0))
  sns.despine(ax=a,left=True,bottom=True)
 a,b=axs
+a.axvline(-8/9,ls='--',color=red,lw=1.6)
