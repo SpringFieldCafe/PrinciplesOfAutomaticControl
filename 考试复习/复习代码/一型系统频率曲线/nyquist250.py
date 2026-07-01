@@ -17,3 +17,4 @@ for i,a in enumerate(axs):
  a.grid(color='#eaf0f3')
  for f in (a.axhline,a.axvline):f(0,color=ink,lw=1)
  sns.lineplot(x=z(w).real,y=z(w).imag,sort=False,estimator=None,ax=a,color=blue,lw=3)
+ for v,u in ([(1.1,1.26),(3,3.5)],[(10,11),(18,21),(35,45)])[i]:
