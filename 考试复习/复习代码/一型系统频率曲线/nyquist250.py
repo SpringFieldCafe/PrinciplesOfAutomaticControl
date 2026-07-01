@@ -15,3 +15,4 @@ for i,a in enumerate(axs):
  a.set_title(['01    低频端沿虚部负方向无限延伸','02    高频端从第二象限趋近原点'][i],loc='left',pad=15,color=ink)
  a.set(xlim=[(-1.1,.15),(-.19,.03)][i],ylim=[(-3.5,.55),(-.065,.095)][i],xlabel='Re',ylabel='Im')
  a.grid(color='#eaf0f3')
+ for f in (a.axhline,a.axvline):f(0,color=ink,lw=1)
