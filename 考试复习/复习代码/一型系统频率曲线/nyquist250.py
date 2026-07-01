@@ -18,3 +18,4 @@ for i,a in enumerate(axs):
  for f in (a.axhline,a.axvline):f(0,color=ink,lw=1)
  sns.lineplot(x=z(w).real,y=z(w).imag,sort=False,estimator=None,ax=a,color=blue,lw=3)
  for v,u in ([(1.1,1.26),(3,3.5)],[(10,11),(18,21),(35,45)])[i]:
+  a.annotate('',(z(u).real,z(u).imag),(z(v).real,z(v).imag),arrowprops=dict(arrowstyle='-|>',color=blue,mutation_scale=19,lw=2,shrinkA=0,shrinkB=0))
