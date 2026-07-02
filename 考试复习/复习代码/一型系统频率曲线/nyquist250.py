@@ -32,3 +32,4 @@ b.annotate(r'$\omega\to\infty$',(-.001,.001),(-.066,-.033),color=blue,fontsize=1
 b.text(-.168,.069,r'$\arg L\to -270^\circ$',color=blue,fontsize=15)
 fig.savefig(OUT / 'nyquist250.png',dpi=180)
 fig.savefig(OUT / 'nyquist250.pdf')
+from PIL import Image
