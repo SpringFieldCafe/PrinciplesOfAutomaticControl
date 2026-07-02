@@ -27,3 +27,4 @@ a.text(-.69,-3.23,r'$\omega\to0^+,\quad \mathrm{Im}\to-\infty$',color=red,fontsi
 a.text(-.5,-1.6,'箭头表示频率增大',color=blue)
 b.scatter([-1/6,0],[0,0],s=58,c=[red,'white'],edgecolors=[red,blue],zorder=5)
 b.text(-.181,-.019,r'$(-1/6,\,0)$',color=red)
+b.text(-.181,-.033,r'$\omega=5\sqrt{3}$',color=red)
