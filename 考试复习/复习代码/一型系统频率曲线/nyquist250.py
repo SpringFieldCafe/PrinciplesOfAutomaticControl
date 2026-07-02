@@ -24,3 +24,4 @@ a,b=axs
 a.axvline(-8/9,ls='--',color=red,lw=1.6)
 a.text(-.85,.24,r'$\mathrm{Re}=-8/9$',color=red)
 a.text(-.69,-3.23,r'$\omega\to0^+,\quad \mathrm{Im}\to-\infty$',color=red,fontsize=14)
+a.text(-.5,-1.6,'箭头表示频率增大',color=blue)
