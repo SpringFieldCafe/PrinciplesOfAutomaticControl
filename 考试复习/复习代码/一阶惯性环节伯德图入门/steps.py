@@ -10,3 +10,4 @@ a=-10*np.log10(1+(w/10)**2)
 p=-np.degrees(np.arctan(w/10))
 b,r='#16659b','#ce501e'
 for i in range(3):
+    f,x=plt.subplots(figsize=(8,3.25),layout='constrained')
