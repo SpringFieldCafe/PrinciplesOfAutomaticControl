@@ -8,3 +8,4 @@ sns.set_theme(style='whitegrid',font='Microsoft YaHei',rc={'axes.unicode_minus':
 w=np.logspace(-1,3,401)
 a=-10*np.log10(1+(w/10)**2)
 p=-np.degrees(np.arctan(w/10))
+b,r='#16659b','#ce501e'
