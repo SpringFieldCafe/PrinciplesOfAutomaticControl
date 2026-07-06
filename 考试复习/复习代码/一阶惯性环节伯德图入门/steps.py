@@ -6,3 +6,4 @@ import matplotlib.pyplot as plt
 import numpy as np
 sns.set_theme(style='whitegrid',font='Microsoft YaHei',rc={'axes.unicode_minus':False})
 w=np.logspace(-1,3,401)
+a=-10*np.log10(1+(w/10)**2)
