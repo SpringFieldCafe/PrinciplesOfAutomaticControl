@@ -12,3 +12,4 @@ b,r='#16659b','#ce501e'
 for i in range(3):
     f,x=plt.subplots(figsize=(8,3.25),layout='constrained')
     x.set(xscale='log',xlim=(.1,1000),xlabel='角频率 ω（rad/s）')
+    x.set_xticks([.1,1,10,100,1000],['0.1','1','10','100','1000'])
