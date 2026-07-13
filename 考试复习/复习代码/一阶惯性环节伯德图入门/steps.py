@@ -21,3 +21,4 @@ for i in range(3):
         x.plot(w,a,color=b,lw=2.5)
         if i:
             x.plot(w,a+20,color=r,lw=2.5)
+            for t in [1,10,100]:
