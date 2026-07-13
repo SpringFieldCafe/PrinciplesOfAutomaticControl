@@ -13,3 +13,4 @@ for i in range(3):
     f,x=plt.subplots(figsize=(8,3.25),layout='constrained')
     x.set(xscale='log',xlim=(.1,1000),xlabel='角频率 ω（rad/s）')
     x.set_xticks([.1,1,10,100,1000],['0.1','1','10','100','1000'])
+    x.set_title(['①  原来的幅频曲线   K = 1','②  乘以 10，整条曲线上移 20 dB','③  两条相频曲线完全重合'][i],loc='left')
