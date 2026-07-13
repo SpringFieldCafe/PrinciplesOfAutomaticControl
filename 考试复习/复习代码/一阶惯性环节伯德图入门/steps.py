@@ -19,3 +19,4 @@ for i in range(3):
     if i<2:
         x.set(ylim=(-45,28),yticks=range(-40,21,10))
         x.plot(w,a,color=b,lw=2.5)
+        if i:
