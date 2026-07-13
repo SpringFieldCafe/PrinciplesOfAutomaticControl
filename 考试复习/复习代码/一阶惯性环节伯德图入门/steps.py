@@ -15,3 +15,4 @@ for i in range(3):
     x.set_xticks([.1,1,10,100,1000],['0.1','1','10','100','1000'])
     x.set_title(['①  原来的幅频曲线   K = 1','②  乘以 10，整条曲线上移 20 dB','③  两条相频曲线完全重合'][i],loc='left')
     x.axvline(10,color='gray',ls=':')
+    x.set_ylabel('相位（°）' if i==2 else '幅值（dB）')
