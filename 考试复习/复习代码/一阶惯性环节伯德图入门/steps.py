@@ -22,3 +22,4 @@ for i in range(3):
         if i:
             x.plot(w,a+20,color=r,lw=2.5)
             for t in [1,10,100]:
+                y=-10*np.log10(1+(t/10)**2)
