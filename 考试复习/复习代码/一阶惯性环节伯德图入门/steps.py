@@ -23,3 +23,4 @@ for i in range(3):
             x.plot(w,a+20,color=r,lw=2.5)
             for t in [1,10,100]:
                 y=-10*np.log10(1+(t/10)**2)
+                x.annotate('',(t,y+20),(t,y),arrowprops=dict(arrowstyle='->',color='#304056',lw=2))
