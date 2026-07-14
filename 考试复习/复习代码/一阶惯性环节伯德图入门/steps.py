@@ -24,3 +24,4 @@ for i in range(3):
             for t in [1,10,100]:
                 y=-10*np.log10(1+(t/10)**2)
                 x.annotate('',(t,y+20),(t,y),arrowprops=dict(arrowstyle='->',color='#304056',lw=2))
+                x.text(t*1.12,y+9,'+20',fontsize=10)
