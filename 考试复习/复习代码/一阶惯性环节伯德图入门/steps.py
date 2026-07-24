@@ -27,3 +27,4 @@ for i in range(3):
                 x.text(t*1.12,y+9,'+20',fontsize=10)
         for j in range(i+1):
             y=-3.01+20*j
+            x.scatter(10,y,color=[b,r][j])
