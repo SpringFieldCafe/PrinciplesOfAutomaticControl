@@ -26,3 +26,4 @@ for i in range(3):
                 x.annotate('',(t,y+20),(t,y),arrowprops=dict(arrowstyle='->',color='#304056',lw=2))
                 x.text(t*1.12,y+9,'+20',fontsize=10)
         for j in range(i+1):
+            y=-3.01+20*j
