@@ -28,3 +28,4 @@ for i in range(3):
         for j in range(i+1):
             y=-3.01+20*j
             x.scatter(10,y,color=[b,r][j])
+            x.text(8,y+2 if j else y-6,['-3 dB','17 dB'][j],ha='right')
