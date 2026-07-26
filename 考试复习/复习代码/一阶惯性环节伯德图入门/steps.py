@@ -37,3 +37,4 @@ for i in range(3):
         x.text(13,-42,'-45°')
         x.legend()
     sns.despine()
+    f.savefig(Path(__file__).with_name(f'step{i+1}.png'),dpi=140)
