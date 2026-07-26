@@ -36,3 +36,4 @@ for i in range(3):
         x.scatter(10,-45,color=r,zorder=5)
         x.text(13,-42,'-45°')
         x.legend()
+    sns.despine()
