@@ -34,3 +34,4 @@ for i in range(3):
         x.plot(w,p,color=b,lw=4,label='K = 1')
         x.plot(w,p,color=r,ls='--',lw=2,label='K = 10')
         x.scatter(10,-45,color=r,zorder=5)
+        x.text(13,-42,'-45°')
