@@ -30,3 +30,4 @@ for i in range(3):
             x.scatter(10,y,color=[b,r][j])
             x.text(8,y+2 if j else y-6,['-3 dB','17 dB'][j],ha='right')
     else:
+        x.set_yticks([0,-45,-90])
