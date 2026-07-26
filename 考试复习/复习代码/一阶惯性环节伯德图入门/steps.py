@@ -32,3 +32,4 @@ for i in range(3):
     else:
         x.set_yticks([0,-45,-90])
         x.plot(w,p,color=b,lw=4,label='K = 1')
+        x.plot(w,p,color=r,ls='--',lw=2,label='K = 10')
