@@ -31,3 +31,4 @@ for i in range(3):
             x.text(8,y+2 if j else y-6,['-3 dB','17 dB'][j],ha='right')
     else:
         x.set_yticks([0,-45,-90])
+        x.plot(w,p,color=b,lw=4,label='K = 1')
