@@ -12,3 +12,4 @@ for a,x,y,title in zip(ax,[(-1,11),(-.035,.155)],[(-3,17),(-.095,.055)],['低频
  w=np.geomspace(.1,100,5000);v=z(w)
  a.plot(v.real,v.imag,color='#007c87',lw=2)
  for t in [.61,.83,1.52,2.1,3]:
+  u,b=z(t),z(t*1.04)
