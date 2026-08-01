@@ -10,3 +10,4 @@ for a,x,y,title in zip(ax,[(-1,11),(-.035,.155)],[(-3,17),(-.095,.055)],['低频
  a.set(xlim=x,ylim=y,title=title,xlabel='Re',ylabel='Im')
  a.axhline(0,color='gray',lw=.8);a.axvline(0,color='gray',lw=.8)
  w=np.geomspace(.1,100,5000);v=z(w)
+ a.plot(v.real,v.imag,color='#007c87',lw=2)
