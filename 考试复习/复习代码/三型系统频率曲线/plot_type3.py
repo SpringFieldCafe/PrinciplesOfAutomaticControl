@@ -5,3 +5,4 @@ p.rcParams['font.family']='Microsoft YaHei'
 f,ax=p.subplots(1,2,figsize=(10,4.7))
 def z(w):
  s=1j*w
+ return 12/(s**3*(1+s)*(2+s))
