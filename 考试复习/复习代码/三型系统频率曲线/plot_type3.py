@@ -9,3 +9,4 @@ def z(w):
 for a,x,y,title in zip(ax,[(-1,11),(-.035,.155)],[(-3,17),(-.095,.055)],['低频段从右上方进入','放大原点附近']):
  a.set(xlim=x,ylim=y,title=title,xlabel='Re',ylabel='Im')
  a.axhline(0,color='gray',lw=.8);a.axvline(0,color='gray',lw=.8)
+ w=np.geomspace(.1,100,5000);v=z(w)
