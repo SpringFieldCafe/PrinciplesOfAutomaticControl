@@ -18,3 +18,4 @@ for a,x,y,title in zip(ax,[(-1,11),(-.035,.155)],[(-3,17),(-.095,.055)],['低频
 ax[0].text(1.35,.4,r'$\omega=\sqrt{2}$')
 ax[1].text(.005,.006,r'$\omega\to\infty$')
 f.suptitle(r'$G(s)=12/[s^3(s+1)(s+2)]$    正频率奈奎斯特曲线')
+f.tight_layout();f.savefig(OUT / 'type3.png',dpi=155)
