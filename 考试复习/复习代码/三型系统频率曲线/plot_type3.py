@@ -15,3 +15,4 @@ for a,x,y,title in zip(ax,[(-1,11),(-.035,.155)],[(-3,17),(-.095,.055)],['低频
   u,b=z(t),z(t*1.04)
   a.annotate('',(b.real,b.imag),(u.real,u.imag),arrowprops=dict(arrowstyle='-|>',mutation_scale=16,color='#007c87'))
  a.scatter([1,0],[0,0],color='#cc5325')
+ax[0].text(1.35,.4,r'$\omega=\sqrt{2}$')
