@@ -14,3 +14,4 @@ for a,x,y,title in zip(ax,[(-1,11),(-.035,.155)],[(-3,17),(-.095,.055)],['低频
  for t in [.61,.83,1.52,2.1,3]:
   u,b=z(t),z(t*1.04)
   a.annotate('',(b.real,b.imag),(u.real,u.imag),arrowprops=dict(arrowstyle='-|>',mutation_scale=16,color='#007c87'))
+ a.scatter([1,0],[0,0],color='#cc5325')
