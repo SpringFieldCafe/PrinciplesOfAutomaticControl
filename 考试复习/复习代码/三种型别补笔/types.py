@@ -6,3 +6,4 @@ import seaborn as sns
 out = Path(__file__).resolve().parent
 sns.set_theme(style="white",font="Microsoft YaHei")
 ink,red,blue="#183249","#d95019","#146c92"
+fig,axes=plt.subplots(1,3,figsize=(13,5))
