@@ -18,3 +18,4 @@ for n,a in enumerate(axes,1):
     a.text(1.27,.05,"Re")
     a.text(.06,1.15,"Im")
     for j in range(n):
+        t=np.linspace(n*np.pi/2-j*np.pi,n*np.pi/2-(j+1)*np.pi,301)
