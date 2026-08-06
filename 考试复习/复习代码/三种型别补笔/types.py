@@ -11,3 +11,4 @@ fig.subplots_adjust(left=.02,right=.98,top=.76,bottom=.17)
 fig.text(.04,.89,"奈奎斯特补笔   /   沿箭头顺时针走",fontsize=21,color=ink,weight="bold")
 for n,a in enumerate(axes,1):
     a.set(xlim=(-1.48,1.48),ylim=(-1.32,1.32),aspect="equal")
+    a.axis("off")
