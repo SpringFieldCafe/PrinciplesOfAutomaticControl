@@ -17,3 +17,4 @@ for n,a in enumerate(axes,1):
     a.axvline(0,color="#bbc8d2",lw=1)
     a.text(1.27,.05,"Re")
     a.text(.06,1.15,"Im")
+    for j in range(n):
