@@ -15,3 +15,4 @@ for n,a in enumerate(axes,1):
     a.set_title(f"{n} 型     {180*n}°",color=ink,fontsize=17)
     a.axhline(0,color="#bbc8d2",lw=1)
     a.axvline(0,color="#bbc8d2",lw=1)
+    a.text(1.27,.05,"Re")
