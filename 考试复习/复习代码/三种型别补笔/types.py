@@ -13,3 +13,4 @@ for n,a in enumerate(axes,1):
     a.set(xlim=(-1.48,1.48),ylim=(-1.32,1.32),aspect="equal")
     a.axis("off")
     a.set_title(f"{n} 型     {180*n}°",color=ink,fontsize=17)
+    a.axhline(0,color="#bbc8d2",lw=1)
