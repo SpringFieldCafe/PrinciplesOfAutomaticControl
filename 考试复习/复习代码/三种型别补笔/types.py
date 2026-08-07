@@ -22,3 +22,4 @@ for n,a in enumerate(axes,1):
         z=np.exp(1j*t)
         color=blue if j==2 else red
         sns.lineplot(ax=a,x=z.real,y=z.imag,sort=False,estimator=None,color=color,lw=3.4,ls="--" if j==2 else "-")
+        for k in ([85,225] if j!=2 else [145]):
