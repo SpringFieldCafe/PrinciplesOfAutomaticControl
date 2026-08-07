@@ -23,3 +23,4 @@ for n,a in enumerate(axes,1):
         color=blue if j==2 else red
         sns.lineplot(ax=a,x=z.real,y=z.imag,sort=False,estimator=None,color=color,lw=3.4,ls="--" if j==2 else "-")
         for k in ([85,225] if j!=2 else [145]):
+            a.annotate("",(z[k].real,z[k].imag),(z[k-14].real,z[k-14].imag),arrowprops=dict(arrowstyle="-|>",mutation_scale=22,lw=2,color=color))
