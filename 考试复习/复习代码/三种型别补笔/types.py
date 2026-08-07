@@ -25,3 +25,4 @@ for n,a in enumerate(axes,1):
         for k in ([85,225] if j!=2 else [145]):
             a.annotate("",(z[k].real,z[k].imag),(z[k-14].real,z[k-14].imag),arrowprops=dict(arrowstyle="-|>",mutation_scale=22,lw=2,color=color))
     for x,y,label in [[(0,1,"起"),(0,-1,"止")],[(-1,0,"起止")],[(0,-1,"起"),(0,1,"止")]][n-1]:
+        a.scatter(x,y,s=52,color=ink,zorder=6)
