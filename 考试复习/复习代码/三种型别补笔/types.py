@@ -20,3 +20,4 @@ for n,a in enumerate(axes,1):
     for j in range(n):
         t=np.linspace(n*np.pi/2-j*np.pi,n*np.pi/2-(j+1)*np.pi,301)
         z=np.exp(1j*t)
+        color=blue if j==2 else red
