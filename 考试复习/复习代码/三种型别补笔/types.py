@@ -29,3 +29,4 @@ for n,a in enumerate(axes,1):
         a.text(x-.12,y+.12 if not y else y*(.77 if n==3 else 1),label,ha="right",va="center",color=ink)
     a.text(0,-1.29,["右半圈","从左端出发，绕一整圈","一整圈后，再走左半圈"][n-1],ha="center",color=ink,fontsize=13)
 fig.text(.05,.045,"正增益，沿虚轴向上绕开原点。圆弧按方向示意，半径已缩小。3 型的蓝色虚线与第一段重合。",color=ink,fontsize=12)
+for ext in ("png","pdf"):
