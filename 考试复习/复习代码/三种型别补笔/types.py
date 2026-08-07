@@ -27,3 +27,4 @@ for n,a in enumerate(axes,1):
     for x,y,label in [[(0,1,"起"),(0,-1,"止")],[(-1,0,"起止")],[(0,-1,"起"),(0,1,"止")]][n-1]:
         a.scatter(x,y,s=52,color=ink,zorder=6)
         a.text(x-.12,y+.12 if not y else y*(.77 if n==3 else 1),label,ha="right",va="center",color=ink)
+    a.text(0,-1.29,["右半圈","从左端出发，绕一整圈","一整圈后，再走左半圈"][n-1],ha="center",color=ink,fontsize=13)
