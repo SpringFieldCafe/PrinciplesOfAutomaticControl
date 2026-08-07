@@ -26,3 +26,4 @@ for n,a in enumerate(axes,1):
             a.annotate("",(z[k].real,z[k].imag),(z[k-14].real,z[k-14].imag),arrowprops=dict(arrowstyle="-|>",mutation_scale=22,lw=2,color=color))
     for x,y,label in [[(0,1,"起"),(0,-1,"止")],[(-1,0,"起止")],[(0,-1,"起"),(0,1,"止")]][n-1]:
         a.scatter(x,y,s=52,color=ink,zorder=6)
+        a.text(x-.12,y+.12 if not y else y*(.77 if n==3 else 1),label,ha="right",va="center",color=ink)
