@@ -31,3 +31,4 @@ for n,a in enumerate(axes,1):
 fig.text(.05,.045,"正增益，沿虚轴向上绕开原点。圆弧按方向示意，半径已缩小。3 型的蓝色虚线与第一段重合。",color=ink,fontsize=12)
 for ext in ("png","pdf"):
     fig.savefig(out / ("types."+ext),dpi=160)
+
