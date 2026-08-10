@@ -8,3 +8,4 @@ def db(x):
     return 20*np.log10(abs(10*(1+.5*s)/(s*(1+.1*s)*(1+.01*s))))
 x=np.array([.1,2,10,100,1000])
 y=20*np.log10(5)+np.array([20*np.log10(20),0,0,-20,-60])
+fig,ax=plt.subplots(figsize=(10,6))
