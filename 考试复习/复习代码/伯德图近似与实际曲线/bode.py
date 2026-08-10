@@ -14,3 +14,4 @@ ax.set(xlim=(.1,1000),ylim=(-50,46),ylabel='幅值 L (dB)',xlabel='角频率 ω 
 ax.set_xticks([.1,1,2,10,100,1000],['0.1','1','2','10','100','1000'])
 ax.grid(which='both',alpha=.17)
 ax.axhline(0,color='gray',lw=1)
+for a in x[1:-1]: ax.axvline(a,color='#778899',ls=':')
