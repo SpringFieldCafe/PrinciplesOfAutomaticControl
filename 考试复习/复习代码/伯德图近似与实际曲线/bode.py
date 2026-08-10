@@ -9,3 +9,4 @@ def db(x):
 x=np.array([.1,2,10,100,1000])
 y=20*np.log10(5)+np.array([20*np.log10(20),0,0,-20,-60])
 fig,ax=plt.subplots(figsize=(10,6))
+ax.set_xscale('log')
