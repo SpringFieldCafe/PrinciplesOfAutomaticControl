@@ -21,3 +21,4 @@ ax.scatter(x[1:-1],y[1:-1],color='#d45313',zorder=4)
 ax.scatter(x[1:-1],db(x[1:-1]),color='#0865ac',zorder=4)
 for a,b,t in [(.27,36,'−20 dB/dec'),(4.5,21,'0 dB/dec'),(34,9,'−20 dB/dec'),(200,-13,'−40 dB/dec')]:
     ax.text(a,b,t,color='#ae400e',ha='center')
+ax.legend(frameon=False)
