@@ -24,3 +24,4 @@ for a,b,t in [(.27,36,'−20 dB/dec'),(4.5,21,'0 dB/dec'),(34,9,'−20 dB/dec'),
 ax.legend(frameon=False)
 ax.set_title('伯德幅频图  |  三个转折频率  2、10、100 rad/s',pad=14)
 fig.tight_layout()
+fig.savefig(Path(__file__).with_name('bode.png'),dpi=150)
