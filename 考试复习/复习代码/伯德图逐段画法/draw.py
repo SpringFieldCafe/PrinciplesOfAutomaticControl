@@ -18,3 +18,4 @@ for i,ax in enumerate(axs.flat):
  for j in range(i+1):
   c='#c44412' if j==i else '#175978'
   ax.plot(x[j:j+2],y[j:j+2],'-o',color=c,lw=2.6,ms=5)
+  ax.annotate(f'{m[j]}',((x[j]*x[j+1])**.5,(y[j]+y[j+1])/2),xytext=(7,6),textcoords='offset points',color=c,weight='bold')
