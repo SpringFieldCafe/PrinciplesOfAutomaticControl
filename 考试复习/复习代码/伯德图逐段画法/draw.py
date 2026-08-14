@@ -13,3 +13,4 @@ fig,axs=p.subplots(2,2,figsize=(13,8),layout='constrained')
 for i,ax in enumerate(axs.flat):
  ax.set(xscale='log',xlim=(.08,85),ylim=(-60,55),ylabel='L / dB',xlabel='ω / (rad/s)')
  ax.set_xticks([.1,1,3,6,10,60],['0.1','1','3','6','10','60'])
+ ax.grid(which='both',color='#e3e9ef');ax.axhline(0,color='#718295')
