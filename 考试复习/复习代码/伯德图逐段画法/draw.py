@@ -16,3 +16,4 @@ for i,ax in enumerate(axs.flat):
  ax.grid(which='both',color='#e3e9ef');ax.axhline(0,color='#718295')
  ax.set_title(f'{i+1}   '+titles[i],loc='left',color='#133957')
  for j in range(i+1):
+  c='#c44412' if j==i else '#175978'
