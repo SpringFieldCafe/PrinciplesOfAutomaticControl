@@ -23,3 +23,4 @@ for i,ax in enumerate(axs.flat):
  ax.text(.12,46,'46.02')
 fig.suptitle('幅频渐近线     /     橙色为新画的一段，粗体数字为斜率（dB/dec）',fontsize=15)
 fig.savefig(d/'steps.png',dpi=135)
+from PIL import Image
