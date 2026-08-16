@@ -22,3 +22,4 @@ for i,ax in enumerate(axs.flat):
   ax.annotate(f'{y[j+1]:.2f}',(x[j+1],y[j+1]),xytext=[(-6,-16),(-20,-5),(-6,-16),(-4,14)][j],ha='right',textcoords='offset points',color=c)
  ax.text(.12,46,'46.02')
 fig.suptitle('幅频渐近线     /     橙色为新画的一段，粗体数字为斜率（dB/dec）',fontsize=15)
+fig.savefig(d/'steps.png',dpi=135)
