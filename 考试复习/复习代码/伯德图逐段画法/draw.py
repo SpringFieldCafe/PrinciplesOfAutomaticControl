@@ -25,3 +25,4 @@ fig.suptitle('幅频渐近线     /     橙色为新画的一段，粗体数字�
 fig.savefig(d/'steps.png',dpi=135)
 from PIL import Image
 im=Image.open(d/'steps.png');im.thumbnail((720,480));im.save(d/'preview.png')
+
