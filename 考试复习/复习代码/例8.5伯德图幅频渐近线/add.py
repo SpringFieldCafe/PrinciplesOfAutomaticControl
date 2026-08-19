@@ -8,3 +8,4 @@ sns.set_theme(style='whitegrid',font='Microsoft YaHei',rc={'axes.unicode_minus':
 w=np.array([.5,1,2,5,10,20,50,100,200])
 y=np.zeros_like(w)
 for i,(name,b,k) in enumerate([('比例环节 × 5',1,14),('积分环节 1/s',1,-20),('惯性环节',2,-20),('一阶微分环节',10,20),('二阶振荡环节',50,-40)],1):
+ old=y.copy()
