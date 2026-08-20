@@ -11,3 +11,4 @@ for i,(name,b,k) in enumerate([('比例环节 × 5',1,14),('积分环节 1/s',1,
  old=y.copy()
  y=y+(14 if i==1 else k*(np.log10(w) if i==2 else np.maximum(0,np.log10(w/b))))
  f,x=plt.subplots(figsize=(8.6,3.55),layout='constrained')
+ x.set_xscale('log')
