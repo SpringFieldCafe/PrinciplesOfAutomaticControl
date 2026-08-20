@@ -13,3 +13,4 @@ for i,(name,b,k) in enumerate([('比例环节 × 5',1,14),('积分环节 1/s',1,
  f,x=plt.subplots(figsize=(8.6,3.55),layout='constrained')
  x.set_xscale('log')
  x.set(xlim=(.46,220),ylim=(-82,30),xlabel='角频率 ω（rad/s）',ylabel='幅值（dB）')
+ x.set_xticks(w,[f'{a:g}' for a in w])
