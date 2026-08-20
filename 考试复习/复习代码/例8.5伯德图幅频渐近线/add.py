@@ -16,3 +16,4 @@ for i,(name,b,k) in enumerate([('比例环节 × 5',1,14),('积分环节 1/s',1,
  x.set_xticks(w,[f'{a:g}' for a in w])
  x.axhline(0,color='#7a8996')
  x.plot(w,old,'--',color='#89959e',lw=2,label='上一步' if i>1 else '0 dB 基准')
+ x.plot(w,y,color='#11679b',lw=3,label='本步结果')
