@@ -14,3 +14,4 @@ for i,(name,b,k) in enumerate([('比例环节 × 5',1,14),('积分环节 1/s',1,
  x.set_xscale('log')
  x.set(xlim=(.46,220),ylim=(-82,30),xlabel='角频率 ω（rad/s）',ylabel='幅值（dB）')
  x.set_xticks(w,[f'{a:g}' for a in w])
+ x.axhline(0,color='#7a8996')
