@@ -10,3 +10,4 @@ y=np.zeros_like(w)
 for i,(name,b,k) in enumerate([('比例环节 × 5',1,14),('积分环节 1/s',1,-20),('惯性环节',2,-20),('一阶微分环节',10,20),('二阶振荡环节',50,-40)],1):
  old=y.copy()
  y=y+(14 if i==1 else k*(np.log10(w) if i==2 else np.maximum(0,np.log10(w/b))))
+ f,x=plt.subplots(figsize=(8.6,3.55),layout='constrained')
