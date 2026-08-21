@@ -20,3 +20,4 @@ for i,(name,b,k) in enumerate([('比例环节 × 5',1,14),('积分环节 1/s',1,
  v=y[w==b][0]
  x.axvline(b,color='#dc7429',ls=':',lw=1.5)
  x.scatter(b,v,color='#dc7429',s=60,zorder=5)
+ x.annotate(f'({b}, {v:.0f} dB)',(b,v),xytext=(9,9),textcoords='offset points',color='#a0480c',fontsize=10)
