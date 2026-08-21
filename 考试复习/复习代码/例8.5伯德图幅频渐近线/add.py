@@ -24,3 +24,4 @@ for i,(name,b,k) in enumerate([('比例环节 × 5',1,14),('积分环节 1/s',1,
  if i==1:x.annotate('+14 dB',(10,14),(10,-20),ha='center',arrowprops=dict(arrowstyle='->',color='#dc7429'))
  else:
   for j,(a,c,s) in enumerate([(.5,2,-20),(2,10,-40),(10,50,-20),(50,200,-60)][:i-1]):
+   x.text(np.sqrt(a*c),np.mean([y[w==a],y[w==c]])-10,str(s),ha='center',color='#11679b',weight='bold')
