@@ -23,3 +23,4 @@ for i,(name,b,k) in enumerate([('比例环节 × 5',1,14),('积分环节 1/s',1,
  x.annotate(f'({b}, {v:.0f} dB)',(b,v),xytext=(9,9),textcoords='offset points',color='#a0480c',fontsize=10)
  if i==1:x.annotate('+14 dB',(10,14),(10,-20),ha='center',arrowprops=dict(arrowstyle='->',color='#dc7429'))
  else:
+  for j,(a,c,s) in enumerate([(.5,2,-20),(2,10,-40),(10,50,-20),(50,200,-60)][:i-1]):
