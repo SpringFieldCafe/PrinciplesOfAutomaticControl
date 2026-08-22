@@ -27,3 +27,4 @@ for i,(name,b,k) in enumerate([('比例环节 × 5',1,14),('积分环节 1/s',1,
    x.text(np.sqrt(a*c),np.mean([y[w==a],y[w==c]])-10,str(s),ha='center',color='#11679b',weight='bold')
  x.legend(loc='upper right',fontsize=9,ncol=2)
  x.set_title(f'{i}   加入{name}'+('' if i==1 else '     （斜率单位为 dB/dec）'),loc='left',fontsize=13)
+ sns.despine()
