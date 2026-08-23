@@ -31,3 +31,4 @@ for i,(name,b,k) in enumerate([('比例环节 × 5',1,14),('积分环节 1/s',1,
  f.savefig(Path(__file__).with_name(f'add{i}.png'),dpi=115)
  plt.close(f)
 print(y)
+
