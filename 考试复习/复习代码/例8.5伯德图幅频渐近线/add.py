@@ -29,3 +29,4 @@ for i,(name,b,k) in enumerate([('比例环节 × 5',1,14),('积分环节 1/s',1,
  x.set_title(f'{i}   加入{name}'+('' if i==1 else '     （斜率单位为 dB/dec）'),loc='left',fontsize=13)
  sns.despine()
  f.savefig(Path(__file__).with_name(f'add{i}.png'),dpi=115)
+ plt.close(f)
