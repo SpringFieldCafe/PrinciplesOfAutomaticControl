@@ -7,3 +7,4 @@ import numpy as np
 sns.set_theme(style='whitegrid',font='Microsoft YaHei',rc={'axes.unicode_minus':False})
 f,x=plt.subplots(figsize=(9,4.7),layout='constrained')
 w=np.array([.5,2,10,50,200])
+y=20*np.log10(5/w)
