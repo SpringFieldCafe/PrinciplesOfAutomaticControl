@@ -11,3 +11,4 @@ y=20*np.log10(5/w)
 for b,k in [(2,-20),(10,20),(50,-40)]:
  y+=k*np.maximum(0,np.log10(w/b))
 x.set_xscale('log')
+x.set(xlim=(.45,230),ylim=(-62,32),xlabel='角频率 ω（rad/s）',ylabel='幅值（dB）')
