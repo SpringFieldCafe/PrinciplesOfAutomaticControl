@@ -10,3 +10,4 @@ w=np.array([.5,2,10,50,200])
 y=20*np.log10(5/w)
 for b,k in [(2,-20),(10,20),(50,-40)]:
  y+=k*np.maximum(0,np.log10(w/b))
+x.set_xscale('log')
