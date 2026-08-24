@@ -8,3 +8,4 @@ sns.set_theme(style='whitegrid',font='Microsoft YaHei',rc={'axes.unicode_minus':
 f,x=plt.subplots(figsize=(9,4.7),layout='constrained')
 w=np.array([.5,2,10,50,200])
 y=20*np.log10(5/w)
+for b,k in [(2,-20),(10,20),(50,-40)]:
