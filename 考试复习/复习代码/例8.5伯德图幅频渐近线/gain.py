@@ -15,3 +15,4 @@ x.set(xlim=(.45,230),ylim=(-62,32),xlabel='角频率 ω（rad/s）',ylabel='幅�
 x.set_xticks([.5,1,2,5,10,20,50,100,200],['0.5','1','2','5','10','20','50','100','200'])
 x.axhline(0,color='#637386')
 for b in w[1:-1]:x.axvline(b,ls='--',color='#d76a29',lw=1.3)
+x.plot(w,y,color='#165788',lw=3)
