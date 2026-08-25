@@ -20,3 +20,4 @@ x.scatter(w[1:-1],y[1:-1],color='#d76a29',zorder=4,s=55)
 for i,k in enumerate([-20,-40,-20,-60]):
  x.text(np.sqrt(w[i]*w[i+1]),(y[i]+y[i+1])/2+6,str(k),ha='center',color='#165788',weight='bold',fontsize=14)
 x.set_title('例 8.5    对数幅频渐近线（各段斜率单位为 dB/dec）',loc='left')
+sns.despine()
