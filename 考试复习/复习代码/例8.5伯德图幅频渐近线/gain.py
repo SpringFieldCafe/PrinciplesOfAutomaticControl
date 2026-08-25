@@ -18,3 +18,4 @@ for b in w[1:-1]:x.axvline(b,ls='--',color='#d76a29',lw=1.3)
 x.plot(w,y,color='#165788',lw=3)
 x.scatter(w[1:-1],y[1:-1],color='#d76a29',zorder=4,s=55)
 for i,k in enumerate([-20,-40,-20,-60]):
+ x.text(np.sqrt(w[i]*w[i+1]),(y[i]+y[i+1])/2+6,str(k),ha='center',color='#165788',weight='bold',fontsize=14)
