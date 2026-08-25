@@ -17,3 +17,4 @@ x.axhline(0,color='#637386')
 for b in w[1:-1]:x.axvline(b,ls='--',color='#d76a29',lw=1.3)
 x.plot(w,y,color='#165788',lw=3)
 x.scatter(w[1:-1],y[1:-1],color='#d76a29',zorder=4,s=55)
+for i,k in enumerate([-20,-40,-20,-60]):
