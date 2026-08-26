@@ -10,3 +10,4 @@ w=np.geomspace(.1,1000,1500)
 def ramp(b):
  return 45*np.clip(1+np.log10(w/b),0,2)
 p=-90-ramp(2)+ramp(10)-np.degrees(np.arctan2(.6*w/50,1-(w/50)**2))
+x.set_xscale('log')
