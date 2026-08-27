@@ -16,3 +16,4 @@ t=[.1,.2,1,2,10,20,50,100,1000]
 x.set_xticks(t,list(map(str,t)))
 for b in (2,10,50):
  x.axvline(b,ls='--',color='#df762e',lw=1.3)
+ x.scatter(b,np.interp(b,w,p),color='#df762e',zorder=5,s=55)
