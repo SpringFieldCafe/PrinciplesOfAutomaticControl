@@ -20,3 +20,4 @@ for b in (2,10,50):
 x.plot(w,p,color='#165788',lw=3)
 x.set_title('例 8.5    对数相频特性（近似画法）',loc='left')
 sns.despine()
+f.savefig(Path(__file__).with_name('phase.png'),dpi=120)
