@@ -13,3 +13,4 @@ p=-90-ramp(2)+ramp(10)-np.degrees(np.arctan2(.6*w/50,1-(w/50)**2))
 x.set_xscale('log')
 x.set(xlim=(.1,1000),ylim=(-292,-60),xlabel='角频率 ω（rad/s）',ylabel='相位 φ（°）',yticks=[-90,-135,-180,-225,-270])
 t=[.1,.2,1,2,10,20,50,100,1000]
+x.set_xticks(t,list(map(str,t)))
