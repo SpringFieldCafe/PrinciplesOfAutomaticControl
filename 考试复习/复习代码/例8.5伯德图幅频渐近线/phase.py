@@ -19,3 +19,4 @@ for b in (2,10,50):
  x.scatter(b,np.interp(b,w,p),color='#df762e',zorder=5,s=55)
 x.plot(w,p,color='#165788',lw=3)
 x.set_title('例 8.5    对数相频特性（近似画法）',loc='left')
+sns.despine()
