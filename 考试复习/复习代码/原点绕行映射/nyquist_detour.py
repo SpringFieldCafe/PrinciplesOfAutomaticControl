@@ -9,3 +9,4 @@ import numpy as np
 import seaborn as sns
 
 out = Path(__file__).parent
+ink, teal, orange, blue, gray = '#183147','#007876','#C34B15','#4C67AC','#768795'
