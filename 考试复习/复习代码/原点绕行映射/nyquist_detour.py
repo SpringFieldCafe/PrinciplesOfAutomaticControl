@@ -17,3 +17,4 @@ def line(z,c,lw=2.7,ls='-',order=3):
     z=np.asarray(z,dtype=complex)
     sns.lineplot(x=z.real,y=z.imag,sort=False,estimator=None,errorbar=None,ax=ax,
                  color=c,lw=lw,ls=ls,zorder=order)
+def arrow(z,w,c,scale=19,lw=2.3):
