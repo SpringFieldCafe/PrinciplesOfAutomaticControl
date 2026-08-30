@@ -14,3 +14,4 @@ sns.set_theme(style='white',font='Microsoft YaHei',rc={'mathtext.fontset':'stix'
 def label(p, text, c=ink, size=15, ha='center'):
     ax.text(p.real,p.imag,text,ha=ha,va='center',fontsize=size,color=c,zorder=10)
 def line(z,c,lw=2.7,ls='-',order=3):
+    z=np.asarray(z,dtype=complex)
