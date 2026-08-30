@@ -12,3 +12,4 @@ out = Path(__file__).parent
 ink, teal, orange, blue, gray = '#183147','#007876','#C34B15','#4C67AC','#768795'
 sns.set_theme(style='white',font='Microsoft YaHei',rc={'mathtext.fontset':'stix','text.color':ink})
 def label(p, text, c=ink, size=15, ha='center'):
+    ax.text(p.real,p.imag,text,ha=ha,va='center',fontsize=size,color=c,zorder=10)
