@@ -7,3 +7,5 @@ from matplotlib.backends.backend_pdf import PdfPages
 from matplotlib.patches import FancyArrowPatch
 import numpy as np
 import seaborn as sns
+
+out = Path(__file__).parent
