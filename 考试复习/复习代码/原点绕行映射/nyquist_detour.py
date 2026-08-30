@@ -15,3 +15,4 @@ def label(p, text, c=ink, size=15, ha='center'):
     ax.text(p.real,p.imag,text,ha=ha,va='center',fontsize=size,color=c,zorder=10)
 def line(z,c,lw=2.7,ls='-',order=3):
     z=np.asarray(z,dtype=complex)
+    sns.lineplot(x=z.real,y=z.imag,sort=False,estimator=None,errorbar=None,ax=ax,
