@@ -20,3 +20,4 @@ def line(z,c,lw=2.7,ls='-',order=3):
 def arrow(z,w,c,scale=19,lw=2.3):
     ax.add_patch(FancyArrowPatch((z.real,z.imag),(w.real,w.imag),
         arrowstyle='-|>',mutation_scale=scale,shrinkA=0,shrinkB=0,color=c,lw=lw,zorder=6))
+def dot(z,c,r=64):
