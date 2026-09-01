@@ -25,3 +25,4 @@ def dot(z,c,r=64):
 def u(t):return np.exp(1j*np.deg2rad(t))
 def arc(radius,a,b,c,marks):
     line(radius*u(np.linspace(a,b,361)),c)
+    for theta in marks:
