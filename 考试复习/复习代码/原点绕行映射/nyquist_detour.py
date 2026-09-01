@@ -21,3 +21,4 @@ def arrow(z,w,c,scale=19,lw=2.3):
     ax.add_patch(FancyArrowPatch((z.real,z.imag),(w.real,w.imag),
         arrowstyle='-|>',mutation_scale=scale,shrinkA=0,shrinkB=0,color=c,lw=lw,zorder=6))
 def dot(z,c,r=64):
+    ax.scatter(z.real,z.imag,color=c,s=r,zorder=7,edgecolors='white',linewidths=1)
