@@ -23,3 +23,4 @@ def arrow(z,w,c,scale=19,lw=2.3):
 def dot(z,c,r=64):
     ax.scatter(z.real,z.imag,color=c,s=r,zorder=7,edgecolors='white',linewidths=1)
 def u(t):return np.exp(1j*np.deg2rad(t))
+def arc(radius,a,b,c,marks):
