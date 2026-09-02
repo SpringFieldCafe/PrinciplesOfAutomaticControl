@@ -28,3 +28,4 @@ def arc(radius,a,b,c,marks):
     for theta in marks:
         h=6*np.sign(b-a)/radius
         arrow(radius*u(theta-h/2),radius*u(theta+h/2),c)
+def axes(left=-.68,right=1.63):
