@@ -36,3 +36,4 @@ def axes(left=-.68,right=1.63):
     label(right-.11-.115j,'Re',gray,12)
     label(-.115+1.28j,'Im',gray,12)
 def base():
+    f,aa=plt.subplots(1,2,figsize=(11.4,6.5))
