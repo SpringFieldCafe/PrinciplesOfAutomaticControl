@@ -40,3 +40,4 @@ def base():
     f.subplots_adjust(left=.022,right=.978,bottom=.108,top=.893,wspace=.045)
     f.add_artist(plt.Line2D([.5,.5],[.13,.95],color='#DFE6E9',lw=1,transform=f.transFigure))
     return f,aa
+def export(name):
