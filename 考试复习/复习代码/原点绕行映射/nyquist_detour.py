@@ -37,3 +37,4 @@ def axes(left=-.68,right=1.63):
     label(-.115+1.28j,'Im',gray,12)
 def base():
     f,aa=plt.subplots(1,2,figsize=(11.4,6.5))
+    f.subplots_adjust(left=.022,right=.978,bottom=.108,top=.893,wspace=.045)
