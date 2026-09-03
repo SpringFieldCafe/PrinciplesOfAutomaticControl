@@ -30,3 +30,4 @@ def arc(radius,a,b,c,marks):
         arrow(radius*u(theta-h/2),radius*u(theta+h/2),c)
 def axes(left=-.68,right=1.63):
     ax.set(xlim=(left,right),ylim=(-1.39,1.39),aspect='equal')
+    ax.axis('off')
