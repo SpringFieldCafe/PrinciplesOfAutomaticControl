@@ -33,3 +33,4 @@ def axes(left=-.68,right=1.63):
     ax.axis('off')
     arrow(left+.03,right-.04,gray,13,1.1)
     arrow(-1.31j,1.32j,gray,13,1.1)
+    label(right-.11-.115j,'Re',gray,12)
