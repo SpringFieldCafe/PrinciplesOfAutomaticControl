@@ -42,3 +42,4 @@ def base():
     return f,aa
 def export(name):
     fig.savefig(out/(name+'.png'),dpi=185,facecolor='white')
+    pdf.savefig(fig)
