@@ -31,3 +31,4 @@ def arc(radius,a,b,c,marks):
 def axes(left=-.68,right=1.63):
     ax.set(xlim=(left,right),ylim=(-1.39,1.39),aspect='equal')
     ax.axis('off')
+    arrow(left+.03,right-.04,gray,13,1.1)
