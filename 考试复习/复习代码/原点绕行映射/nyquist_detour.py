@@ -41,3 +41,4 @@ def base():
     f.add_artist(plt.Line2D([.5,.5],[.13,.95],color='#DFE6E9',lw=1,transform=f.transFigure))
     return f,aa
 def export(name):
+    fig.savefig(out/(name+'.png'),dpi=185,facecolor='white')
