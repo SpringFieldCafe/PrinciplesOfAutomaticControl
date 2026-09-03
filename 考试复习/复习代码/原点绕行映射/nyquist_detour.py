@@ -38,3 +38,4 @@ def axes(left=-.68,right=1.63):
 def base():
     f,aa=plt.subplots(1,2,figsize=(11.4,6.5))
     f.subplots_adjust(left=.022,right=.978,bottom=.108,top=.893,wspace=.045)
+    f.add_artist(plt.Line2D([.5,.5],[.13,.95],color='#DFE6E9',lw=1,transform=f.transFigure))
