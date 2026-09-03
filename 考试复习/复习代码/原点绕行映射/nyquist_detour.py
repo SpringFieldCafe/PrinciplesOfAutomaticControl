@@ -35,3 +35,4 @@ def axes(left=-.68,right=1.63):
     arrow(-1.31j,1.32j,gray,13,1.1)
     label(right-.11-.115j,'Re',gray,12)
     label(-.115+1.28j,'Im',gray,12)
+def base():
