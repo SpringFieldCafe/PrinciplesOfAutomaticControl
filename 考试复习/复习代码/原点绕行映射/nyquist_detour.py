@@ -46,3 +46,4 @@ def export(name):
     plt.close(fig)
 
 with PdfPages(out/'nyquist_detour.pdf') as pdf:
+    fig,aa=base()
