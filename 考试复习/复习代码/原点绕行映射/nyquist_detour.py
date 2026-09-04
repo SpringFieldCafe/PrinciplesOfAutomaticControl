@@ -47,3 +47,4 @@ def export(name):
 
 with PdfPages(out/'nyquist_detour.pdf') as pdf:
     fig,aa=base()
+    for i,ax in enumerate(aa):
