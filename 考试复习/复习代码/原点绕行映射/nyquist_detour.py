@@ -50,3 +50,4 @@ with PdfPages(out/'nyquist_detour.pdf') as pdf:
     for i,ax in enumerate(aa):
         ax.set_title(['$s$ 平面　沿虚轴向上',' $1/s$ 平面　沿补笔向下'][i],fontsize=18,pad=6)
         axes()
+        r=.20
