@@ -58,3 +58,4 @@ with PdfPages(out/'nyquist_detour.pdf') as pdf:
             line([sign*1j*r,sign*1j],teal)
             arrow(sign*.6j-.07j,sign*.6j+.07j,teal)
             dot(sign*1j,outer,47)
+            dot(sign*1j*r,inner,47)
