@@ -55,3 +55,4 @@ with PdfPages(out/'nyquist_detour.pdf') as pdf:
         arc(1,90,-90,outer,[54,-48])
         arc(r,-90,90,inner,[0])
         for sign in [-1,1]:
+            line([sign*1j*r,sign*1j],teal)
