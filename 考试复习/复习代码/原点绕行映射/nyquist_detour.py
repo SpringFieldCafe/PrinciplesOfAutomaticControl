@@ -59,3 +59,4 @@ with PdfPages(out/'nyquist_detour.pdf') as pdf:
             arrow(sign*.6j-.07j,sign*.6j+.07j,teal)
             dot(sign*1j,outer,47)
             dot(sign*1j*r,inner,47)
+            s='+' if sign==1 else '-'
