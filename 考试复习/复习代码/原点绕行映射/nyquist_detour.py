@@ -64,3 +64,4 @@ with PdfPages(out/'nyquist_detour.pdf') as pdf:
             label(-.09+sign*r*1j,'$'+s+('j/R' if i else 'j\\varepsilon')+'$',inner,16,'right')
         label(1.09+.115j,'$1/\\varepsilon$' if i else '$R$',outer,17,'left')
         if not i:
+            ax.scatter(0,0,s=74,color=ink,marker='x',lw=2,zorder=8)
