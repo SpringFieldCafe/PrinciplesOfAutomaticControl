@@ -62,3 +62,4 @@ with PdfPages(out/'nyquist_detour.pdf') as pdf:
             s='+' if sign==1 else '-'
             label(-.09+sign*1j,'$'+s+('j/\\varepsilon' if i else 'jR')+'$',outer,16,'right')
             label(-.09+sign*r*1j,'$'+s+('j/R' if i else 'j\\varepsilon')+'$',inner,16,'right')
+        label(1.09+.115j,'$1/\\varepsilon$' if i else '$R$',outer,17,'left')
