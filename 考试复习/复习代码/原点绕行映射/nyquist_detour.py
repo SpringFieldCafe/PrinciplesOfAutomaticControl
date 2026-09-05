@@ -54,3 +54,4 @@ with PdfPages(out/'nyquist_detour.pdf') as pdf:
         outer,inner=(orange,blue) if i else (blue,orange)
         arc(1,90,-90,outer,[54,-48])
         arc(r,-90,90,inner,[0])
+        for sign in [-1,1]:
