@@ -60,3 +60,4 @@ with PdfPages(out/'nyquist_detour.pdf') as pdf:
             dot(sign*1j,outer,47)
             dot(sign*1j*r,inner,47)
             s='+' if sign==1 else '-'
+            label(-.09+sign*1j,'$'+s+('j/\\varepsilon' if i else 'jR')+'$',outer,16,'right')
