@@ -67,3 +67,4 @@ with PdfPages(out/'nyquist_detour.pdf') as pdf:
             ax.scatter(0,0,s=74,color=ink,marker='x',lw=2,zorder=8)
             label(-.39+.085j,'极点',ink,12,'right')
         else:
+            label(-.12-.078j,'$O$')
