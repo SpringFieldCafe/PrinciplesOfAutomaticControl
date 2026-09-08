@@ -75,3 +75,4 @@ with PdfPages(out/'nyquist_detour.pdf') as pdf:
         fig.add_artist(plt.Line2D([x-.044,x-.009],[.062,.062],color=c,lw=3,transform=fig.transFigure))
         fig.text(x,.062,txt,color=c,va='center',size=13)
     export('nyquist_full')
+    fig,aa=base()
