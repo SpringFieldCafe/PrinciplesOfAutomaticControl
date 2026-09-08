@@ -69,3 +69,4 @@ with PdfPages(out/'nyquist_detour.pdf') as pdf:
         else:
             label(-.12-.078j,'$O$')
         label(.57+.14j,'顺时针',outer,14)
+        label(.55-.15j,'逆时针',inner,13)
