@@ -65,3 +65,4 @@ with PdfPages(out/'nyquist_detour.pdf') as pdf:
         label(1.09+.115j,'$1/\\varepsilon$' if i else '$R$',outer,17,'left')
         if not i:
             ax.scatter(0,0,s=74,color=ink,marker='x',lw=2,zorder=8)
+            label(-.39+.085j,'极点',ink,12,'right')
