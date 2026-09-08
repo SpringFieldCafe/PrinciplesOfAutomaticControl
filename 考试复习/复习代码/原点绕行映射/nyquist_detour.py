@@ -71,3 +71,4 @@ with PdfPages(out/'nyquist_detour.pdf') as pdf:
         label(.57+.14j,'顺时针',outer,14)
         label(.55-.15j,'逆时针',inner,13)
         line([.37-.15j,.26-.095j],inner,1.2)
+    for x,c,txt in [(.09,teal,'虚轴上的两段'),(.38,orange,'绕开极点的小圆弧及其像'),(.74,blue,'外侧大圆弧及其像')]:
