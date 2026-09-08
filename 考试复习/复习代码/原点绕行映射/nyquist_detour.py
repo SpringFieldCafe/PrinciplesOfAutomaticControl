@@ -74,3 +74,4 @@ with PdfPages(out/'nyquist_detour.pdf') as pdf:
     for x,c,txt in [(.09,teal,'虚轴上的两段'),(.38,orange,'绕开极点的小圆弧及其像'),(.74,blue,'外侧大圆弧及其像')]:
         fig.add_artist(plt.Line2D([x-.044,x-.009],[.062,.062],color=c,lw=3,transform=fig.transFigure))
         fig.text(x,.062,txt,color=c,va='center',size=13)
+    export('nyquist_full')
