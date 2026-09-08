@@ -68,3 +68,4 @@ with PdfPages(out/'nyquist_detour.pdf') as pdf:
             label(-.39+.085j,'极点',ink,12,'right')
         else:
             label(-.12-.078j,'$O$')
+        label(.57+.14j,'顺时针',outer,14)
