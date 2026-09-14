@@ -87,3 +87,4 @@ with PdfPages(out/'nyquist_detour.pdf') as pdf:
                 arrow(1.14j*s-.065j,1.14j*s+.065j,teal,16)
             else:
                 line([1j*s,.08j*s],teal)
+                arrow(.68j*s-.075j,.68j*s+.075j,teal,16)
