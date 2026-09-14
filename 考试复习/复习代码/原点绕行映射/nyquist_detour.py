@@ -76,3 +76,4 @@ with PdfPages(out/'nyquist_detour.pdf') as pdf:
         fig.text(x,.062,txt,color=c,va='center',size=13)
     export('nyquist_full')
     fig,aa=base()
+    for i,ax in enumerate(aa):
