@@ -82,3 +82,4 @@ with PdfPages(out/'nyquist_detour.pdf') as pdf:
         axes(-.8,1.83)
         arc(1,-90*d,90*d,orange,[-62*d,46*d])
         for s in [-1,1]:
+            if not i:
