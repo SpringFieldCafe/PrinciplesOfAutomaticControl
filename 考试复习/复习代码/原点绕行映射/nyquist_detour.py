@@ -83,3 +83,4 @@ with PdfPages(out/'nyquist_detour.pdf') as pdf:
         arc(1,-90*d,90*d,orange,[-62*d,46*d])
         for s in [-1,1]:
             if not i:
+                line([1j*s,1.265j*s],teal)
