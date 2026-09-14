@@ -79,3 +79,4 @@ with PdfPages(out/'nyquist_detour.pdf') as pdf:
     for i,ax in enumerate(aa):
         d=1-2*i
         ax.set_title(['$s$ 原点放大　逆时针','$w=1/s$ 补笔　顺时针'][i],fontsize=18,pad=6)
+        axes(-.8,1.83)
