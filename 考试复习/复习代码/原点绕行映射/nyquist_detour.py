@@ -81,3 +81,4 @@ with PdfPages(out/'nyquist_detour.pdf') as pdf:
         ax.set_title(['$s$ 原点放大　逆时针','$w=1/s$ 补笔　顺时针'][i],fontsize=18,pad=6)
         axes(-.8,1.83)
         arc(1,-90*d,90*d,orange,[-62*d,46*d])
+        for s in [-1,1]:
