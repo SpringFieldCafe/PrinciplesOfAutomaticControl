@@ -77,3 +77,4 @@ with PdfPages(out/'nyquist_detour.pdf') as pdf:
     export('nyquist_full')
     fig,aa=base()
     for i,ax in enumerate(aa):
+        d=1-2*i
