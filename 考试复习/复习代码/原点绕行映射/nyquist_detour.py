@@ -89,3 +89,4 @@ with PdfPages(out/'nyquist_detour.pdf') as pdf:
                 line([1j*s,.08j*s],teal)
                 arrow(.68j*s-.075j,.68j*s+.075j,teal,16)
         for a,name,coord in zip([-90,0,90],['A','B','C'],[['-j\\varepsilon','\\varepsilon','+j\\varepsilon'],['+j/\\varepsilon','1/\\varepsilon','-j/\\varepsilon']][i]):
+            p=u(a*d)
