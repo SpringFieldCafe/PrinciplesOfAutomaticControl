@@ -91,3 +91,4 @@ with PdfPages(out/'nyquist_detour.pdf') as pdf:
         for a,name,coord in zip([-90,0,90],['A','B','C'],[['-j\\varepsilon','\\varepsilon','+j\\varepsilon'],['+j/\\varepsilon','1/\\varepsilon','-j/\\varepsilon']][i]):
             p=u(a*d)
             dot(p,orange)
+            label(p+(-.095 if a else .08+.125j*d),'$'+name+("'" if i else "")+'\\; '+coord+'$',orange,15,'right' if a else 'left')
