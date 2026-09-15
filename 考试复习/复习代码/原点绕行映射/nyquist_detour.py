@@ -92,3 +92,4 @@ with PdfPages(out/'nyquist_detour.pdf') as pdf:
             p=u(a*d)
             dot(p,orange)
             label(p+(-.095 if a else .08+.125j*d),'$'+name+("'" if i else "")+'\\; '+coord+'$',orange,15,'right' if a else 'left')
+        p,q=u(-36*d),u(-20*d)
