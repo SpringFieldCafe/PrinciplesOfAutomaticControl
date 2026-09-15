@@ -95,3 +95,4 @@ with PdfPages(out/'nyquist_detour.pdf') as pdf:
         p,q=u(-36*d),u(-20*d)
         line([0,p],ink,1.7)
         line([0,q],gray,1.5,'--')
+        line(.32*u(np.linspace(0,-36*d,36)),blue,2)
