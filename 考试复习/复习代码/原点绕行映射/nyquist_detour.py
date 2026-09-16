@@ -98,3 +98,4 @@ with PdfPages(out/'nyquist_detour.pdf') as pdf:
         line(.32*u(np.linspace(0,-36*d,36)),blue,2)
         label(.54*u(-9*d),'$-\\theta$' if i else '$\\theta$',blue,16)
         line(.67*u(np.linspace(-36*d,-20*d,20)),orange,3)
+        label(.80*u(-28*d),'$-d\\theta$' if i else '$d\\theta$',orange,14)
