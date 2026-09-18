@@ -106,3 +106,4 @@ with PdfPages(out/'nyquist_detour.pdf') as pdf:
         label(p+.09-.08j*d,"$P'$" if i else "$P$",ink,16)
         label(-.112-.08j,'$O$')
         if not i:ax.scatter(0,0,s=68,color=ink,marker='x',lw=2,zorder=8)
+    fig.text(.5,.054,'实线为当前半径，虚线为转过一小步后的半径。黑箭头表示切线方向，角度增量已放大。',ha='center',size=13,color=ink)
