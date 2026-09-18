@@ -104,3 +104,4 @@ with PdfPages(out/'nyquist_detour.pdf') as pdf:
         dot(q,gray,54)
         label(p+.47j*d*p+.05,'$dw$' if i else '$ds$',ink,16,'left')
         label(p+.09-.08j*d,"$P'$" if i else "$P$",ink,16)
+        label(-.112-.08j,'$O$')
