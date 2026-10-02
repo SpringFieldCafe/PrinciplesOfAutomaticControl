@@ -9,3 +9,4 @@ w=np.r_[0,np.geomspace(.001,1e5,5000)]
 s=1j*w
 for i,(z,marks) in enumerate([(.85*(s-2)/(1+s)**2,[.23,.94,3.4]),(3/((s-1)*(s+2)),[.43,1.35,3])],1):
  fig,ax=plt.subplots(figsize=(7,4.9))
+ ax.set_aspect('equal',adjustable='box')
