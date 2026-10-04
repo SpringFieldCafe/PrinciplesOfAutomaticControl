@@ -17,3 +17,4 @@ for i,(z,marks) in enumerate([(.85*(s-2)/(1+s)**2,[.23,.94,3.4]),(3/((s-1)*(s+2)
   for m in marks:
    k=w.searchsorted(m)
    ax.annotate('',(a[k+d*19].real,a[k+d*19].imag),(a[k-d*19].real,a[k-d*19].imag),arrowprops=dict(arrowstyle='-|>',color=c,mutation_scale=18,lw=2))
+ ax.scatter([-1],[0],color='#d33c30',marker='x',s=85,lw=2.6,zorder=6)
