@@ -6,3 +6,4 @@ from PIL import Image
 sns.set_theme(style='whitegrid')
 fig,axes=plt.subplots(2,2,figsize=(11,8))
 for i,(ax,f,marks) in enumerate(zip(axes.flat,[lambda s:(1+2*s)/(s*(s-1)),lambda s:-3*(2*s*s+s+1)/(s+1)**3,lambda s:((s*s+1)/(s+1)**2)**2-1,lambda s:(s*s+1)*(s-2)/(s+1)**3-1],[[.38,1,3],[.32,.75,1.45,4],[.18,.55,1.8,5],[.18,.54,1.5,4]]),3):
+ w=np.unique(np.r_[np.geomspace(.16 if i==3 else .00001,1e6,6000),1])
