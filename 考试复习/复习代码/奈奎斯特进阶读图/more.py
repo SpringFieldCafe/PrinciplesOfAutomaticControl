@@ -9,3 +9,4 @@ for i,(ax,f,marks) in enumerate(zip(axes.flat,[lambda s:(1+2*s)/(s*(s-1)),lambda
  w=np.unique(np.r_[np.geomspace(.16 if i==3 else .00001,1e6,6000),1])
  z=f(1j*w);z[-1]=0
  ax.axhline(0,color='gray',lw=1);ax.axvline(0,color='gray',lw=1)
+ def draw(a,idx,c):
