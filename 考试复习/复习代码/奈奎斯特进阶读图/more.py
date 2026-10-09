@@ -13,3 +13,4 @@ for i,(ax,f,marks) in enumerate(zip(axes.flat,[lambda s:(1+2*s)/(s*(s-1)),lambda
   sns.lineplot(x=a.real,y=a.imag,sort=False,estimator=None,ax=ax,color=c,lw=2)
   for k in idx:
    ax.annotate('',(a[k+15].real,a[k+15].imag),(a[k-15].real,a[k-15].imag),arrowprops=dict(arrowstyle='-|>',color=c,mutation_scale=15,lw=1.7))
+ for d,c in [(1,'#006e88'),(-1,'#8350ab')]:draw(z if d==1 else z[::-1].conj(),[w.searchsorted(m) if d==1 else len(w)-1-w.searchsorted(m) for m in marks],c)
