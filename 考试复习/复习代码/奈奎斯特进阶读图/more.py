@@ -11,3 +11,4 @@ for i,(ax,f,marks) in enumerate(zip(axes.flat,[lambda s:(1+2*s)/(s*(s-1)),lambda
  ax.axhline(0,color='gray',lw=1);ax.axvline(0,color='gray',lw=1)
  def draw(a,idx,c):
   sns.lineplot(x=a.real,y=a.imag,sort=False,estimator=None,ax=ax,color=c,lw=2)
+  for k in idx:
