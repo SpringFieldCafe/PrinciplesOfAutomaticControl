@@ -15,3 +15,4 @@ for i,(ax,f,marks) in enumerate(zip(axes.flat,[lambda s:(1+2*s)/(s*(s-1)),lambda
    ax.annotate('',(a[k+15].real,a[k+15].imag),(a[k-15].real,a[k-15].imag),arrowprops=dict(arrowstyle='-|>',color=c,mutation_scale=15,lw=1.7))
  for d,c in [(1,'#006e88'),(-1,'#8350ab')]:draw(z if d==1 else z[::-1].conj(),[w.searchsorted(m) if d==1 else len(w)-1-w.searchsorted(m) for m in marks],c)
  if i==3:draw(f(.16*np.exp(1j*np.linspace(-np.pi/2,np.pi/2,1001))),[265,730],'#ce791e')
+ ax.scatter([-1],[0],color='crimson',marker='x',s=75,lw=2,zorder=6)
