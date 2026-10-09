@@ -20,3 +20,4 @@ for i,(ax,f,marks) in enumerate(zip(axes.flat,[lambda s:(1+2*s)/(s*(s-1)),lambda
  ax.grid(alpha=.35);ax.margins(.12)
 fig.tight_layout()
 p=Path(__file__).with_name('more.png');fig.savefig(p,dpi=170)
+im=Image.open(p);im.thumbnail((720,550));im.save(p.with_name('more-preview.png'))
