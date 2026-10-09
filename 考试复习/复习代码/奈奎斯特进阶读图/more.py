@@ -18,3 +18,4 @@ for i,(ax,f,marks) in enumerate(zip(axes.flat,[lambda s:(1+2*s)/(s*(s-1)),lambda
  ax.scatter([-1],[0],color='crimson',marker='x',s=75,lw=2,zorder=6)
  ax.set_title('Q'+str(i),loc='left',weight='bold')
  ax.grid(alpha=.35);ax.margins(.12)
+fig.tight_layout()
