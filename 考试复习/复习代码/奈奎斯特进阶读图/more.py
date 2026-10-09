@@ -12,3 +12,4 @@ for i,(ax,f,marks) in enumerate(zip(axes.flat,[lambda s:(1+2*s)/(s*(s-1)),lambda
  def draw(a,idx,c):
   sns.lineplot(x=a.real,y=a.imag,sort=False,estimator=None,ax=ax,color=c,lw=2)
   for k in idx:
+   ax.annotate('',(a[k+15].real,a[k+15].imag),(a[k-15].real,a[k-15].imag),arrowprops=dict(arrowstyle='-|>',color=c,mutation_scale=15,lw=1.7))
