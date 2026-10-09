@@ -19,3 +19,4 @@ for i,(ax,f,marks) in enumerate(zip(axes.flat,[lambda s:(1+2*s)/(s*(s-1)),lambda
  ax.set_title('Q'+str(i),loc='left',weight='bold')
  ax.grid(alpha=.35);ax.margins(.12)
 fig.tight_layout()
+p=Path(__file__).with_name('more.png');fig.savefig(p,dpi=170)
