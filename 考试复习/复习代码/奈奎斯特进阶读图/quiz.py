@@ -8,3 +8,4 @@ for i,(z,marks) in enumerate([(3*(s+2)/(s-1)**2,[.18,.63,1.5,3.9]),(2*(1-s)/(1+s
  z[-1]=0
  fig,ax=plt.subplots(figsize=(8,5))
  ax.axhline(0,color='#697783',lw=1)
+ ax.axvline(0,color='#697783',lw=1)
