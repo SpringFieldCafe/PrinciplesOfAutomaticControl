@@ -11,3 +11,4 @@ for i,(z,marks) in enumerate([(3*(s+2)/(s-1)**2,[.18,.63,1.5,3.9]),(2*(1-s)/(1+s
  ax.axvline(0,color='#697783',lw=1)
  for a,d,c in [(z,1,'#006e88'),(z.conj(),-1,'#8350ab')]:
   sns.lineplot(x=a.real,y=a.imag,sort=False,estimator=None,ax=ax,color=c,lw=2.2)
+  for m in marks:
