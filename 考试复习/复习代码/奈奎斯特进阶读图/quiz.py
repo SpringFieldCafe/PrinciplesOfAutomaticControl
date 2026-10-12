@@ -19,3 +19,4 @@ for i,(z,marks) in enumerate([(3*(s+2)/(s-1)**2,[.18,.63,1.5,3.9]),(2*(1-s)/(1+s
  ax.set(xlabel='Re',ylabel='Im')
  ax.grid(alpha=.3)
  ax.margins(.08,.1)
+ fig.tight_layout()
