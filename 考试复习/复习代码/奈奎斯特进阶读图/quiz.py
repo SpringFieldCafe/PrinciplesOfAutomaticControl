@@ -17,3 +17,4 @@ for i,(z,marks) in enumerate([(3*(s+2)/(s-1)**2,[.18,.63,1.5,3.9]),(2*(1-s)/(1+s
  ax.scatter([-1],[0],color='#d33c30',marker='x',s=100,lw=2.5,zorder=6)
  ax.set_title(f'练习 {i}    /    完整 Nyquist 曲线',loc='left')
  ax.set(xlabel='Re',ylabel='Im')
+ ax.grid(alpha=.3)
