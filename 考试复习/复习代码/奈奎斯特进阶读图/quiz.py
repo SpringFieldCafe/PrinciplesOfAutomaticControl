@@ -13,3 +13,4 @@ for i,(z,marks) in enumerate([(3*(s+2)/(s-1)**2,[.18,.63,1.5,3.9]),(2*(1-s)/(1+s
   sns.lineplot(x=a.real,y=a.imag,sort=False,estimator=None,ax=ax,color=c,lw=2.2)
   for m in marks:
    k=w.searchsorted(m)
+   ax.annotate('',(a[k+d*24].real,a[k+d*24].imag),(a[k-d*24].real,a[k-d*24].imag),arrowprops=dict(arrowstyle='-|>',color=c,mutation_scale=18,lw=2))
