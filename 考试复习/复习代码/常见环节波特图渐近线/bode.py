@@ -15,3 +15,4 @@ for i,(name,g,n) in enumerate([
  a.text(-.36,.5,name+"\n$"+g+"$",transform=a.transAxes,ha="center",va="center",fontsize=13)
  for j,ax in enumerate((a,b)):
   y=(90*n*(np.clip((x+1)/2,0,1) if i>=3 else np.ones(5)) if j else 20*n*(x if i<3 else x.clip(0))+(20 if not i else 0))
+  ax.set(xlim=(-2,2),xticks=x,xticklabels=["0.01","0.1","1","10","100"],ylim=(-210,210) if j else (-50,50),yticks=[-180,-90,0,90,180] if j else [-40,0,40])
