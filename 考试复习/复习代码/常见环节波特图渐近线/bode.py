@@ -12,3 +12,4 @@ x=np.arange(-2,3)
 for i,(name,g,n) in enumerate([
 ("比例","K=10",0),("积分","1/s",-1),("理想微分","s",1),("惯性","1/(1+s)",-1),("一阶微分","1+s",1),("二阶振荡",r"1/(s^2+2\zeta s+1)",-2),("二阶微分",r"s^2+2\zeta s+1",2)]):
  a,b=axes[i]
+ a.text(-.36,.5,name+"\n$"+g+"$",transform=a.transAxes,ha="center",va="center",fontsize=13)
