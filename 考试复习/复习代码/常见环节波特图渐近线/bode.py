@@ -18,3 +18,4 @@ for i,(name,g,n) in enumerate([
   ax.set(xlim=(-2,2),xticks=x,xticklabels=["0.01","0.1","1","10","100"],ylim=(-210,210) if j else (-50,50),yticks=[-180,-90,0,90,180] if j else [-40,0,40])
   ax.tick_params(labelsize=9,pad=-3)
   ax.axhline(0,color="#97a5b2",lw=1)
+  ax.plot(x,y,color=["#0969ae","#c34814"][j],lw=3)
