@@ -21,3 +21,4 @@ for i,(name,g,n) in enumerate([
   ax.plot(x,y,color=["#0969ae","#c34814"][j],lw=3)
   if not i: ax.set_title(["幅值  /  dB","相位  /  °"][j],fontsize=15)
   if not j: ax.text(.97,.82 if n<=0 else .13,("%+d"% (20*n) if n else "0")+" dB/dec",transform=ax.transAxes,ha="right",fontsize=10,color="#0969ae")
+f.text(.59,.014,"角频率 ω（rad/s，对数轴）    转折频率取 1 rad/s",ha="center",fontsize=13)
