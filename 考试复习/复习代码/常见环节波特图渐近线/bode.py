@@ -19,3 +19,4 @@ for i,(name,g,n) in enumerate([
   ax.tick_params(labelsize=9,pad=-3)
   ax.axhline(0,color="#97a5b2",lw=1)
   ax.plot(x,y,color=["#0969ae","#c34814"][j],lw=3)
+  if not i: ax.set_title(["幅值  /  dB","相位  /  °"][j],fontsize=15)
