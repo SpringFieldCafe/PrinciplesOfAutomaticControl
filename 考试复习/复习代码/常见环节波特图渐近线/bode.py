@@ -20,3 +20,4 @@ for i,(name,g,n) in enumerate([
   ax.axhline(0,color="#97a5b2",lw=1)
   ax.plot(x,y,color=["#0969ae","#c34814"][j],lw=3)
   if not i: ax.set_title(["幅值  /  dB","相位  /  °"][j],fontsize=15)
+  if not j: ax.text(.97,.82 if n<=0 else .13,("%+d"% (20*n) if n else "0")+" dB/dec",transform=ax.transAxes,ha="right",fontsize=10,color="#0969ae")
