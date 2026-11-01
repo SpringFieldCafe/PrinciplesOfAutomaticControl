@@ -16,3 +16,4 @@ x.axvspan(.1,1,color='#e3f3fc')
 x.axhline(0,color='#738091',lw=1)
 x.plot(w,y,color='#11679b',lw=3)
 x.scatter(w,y,color=['#11679b','#d55a15']+['#11679b']*4,s=48,zorder=4,clip_on=False)
+for i,(a,b) in enumerate(zip(w,y)):
