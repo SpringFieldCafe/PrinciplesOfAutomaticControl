@@ -18,3 +18,4 @@ x.plot(w,y,color='#11679b',lw=3)
 x.scatter(w,y,color=['#11679b','#d55a15']+['#11679b']*4,s=48,zorder=4,clip_on=False)
 for i,(a,b) in enumerate(zip(w,y)):
  x.annotate(f'{b:.0f} dB',(a,b),xytext=(0,10),textcoords='offset points',ha='left' if i==0 else 'right' if i==5 else 'center',color='#b5420a' if i==1 else '#164569')
+x.set_title('练习 4    幅频渐近线从 0.1 rad/s 开始',loc='left')
