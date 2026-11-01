@@ -20,3 +20,4 @@ for i,(a,b) in enumerate(zip(w,y)):
  x.annotate(f'{b:.0f} dB',(a,b),xytext=(0,10),textcoords='offset points',ha='left' if i==0 else 'right' if i==5 else 'center',color='#b5420a' if i==1 else '#164569')
 x.set_title('练习 4    幅频渐近线从 0.1 rad/s 开始',loc='left')
 sns.despine()
+f.savefig(Path(__file__).with_name('from01.png'),dpi=125)
