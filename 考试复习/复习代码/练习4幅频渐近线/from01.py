@@ -21,3 +21,4 @@ for i,(a,b) in enumerate(zip(w,y)):
 x.set_title('练习 4    幅频渐近线从 0.1 rad/s 开始',loc='left')
 sns.despine()
 f.savefig(Path(__file__).with_name('from01.png'),dpi=125)
+print(y)
