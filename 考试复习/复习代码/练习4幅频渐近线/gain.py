@@ -18,3 +18,4 @@ for i,s in enumerate(k):x.annotate(str(s),(np.sqrt(w[i]*w[i+1]),np.mean(y[i:i+2]
 x.set_title('练习 4    幅频渐近线（橙色数字为斜率，单位 dB/dec）',loc='left')
 sns.despine()
 f.savefig(Path(__file__).with_name('gain.png'),dpi=130)
+print(y)
