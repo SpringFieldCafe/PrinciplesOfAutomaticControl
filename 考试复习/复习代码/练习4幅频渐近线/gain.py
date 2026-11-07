@@ -10,3 +10,4 @@ w=np.array([1,2,10,100,1000])
 k=np.array([-20,-40,-20,-40])
 y=np.r_[40,40+np.cumsum(k*np.diff(np.log10(w)))]
 x.semilogx(w,y,'o-',lw=2.8,color='#11679b')
+x.set(xlim=(.8,1350),ylim=(-65,55),xlabel='角频率 ω（rad/s）',ylabel='幅值（dB）')
