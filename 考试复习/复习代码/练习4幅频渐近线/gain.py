@@ -8,3 +8,4 @@ sns.set_theme(style='whitegrid',font='Microsoft YaHei',rc={'axes.unicode_minus':
 f,x=plt.subplots(figsize=(8,4),layout='constrained')
 w=np.array([1,2,10,100,1000])
 k=np.array([-20,-40,-20,-40])
+y=np.r_[40,40+np.cumsum(k*np.diff(np.log10(w)))]
