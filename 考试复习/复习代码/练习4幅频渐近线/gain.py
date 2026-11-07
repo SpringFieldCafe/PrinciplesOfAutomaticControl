@@ -7,3 +7,4 @@ import numpy as np
 sns.set_theme(style='whitegrid',font='Microsoft YaHei',rc={'axes.unicode_minus':False})
 f,x=plt.subplots(figsize=(8,4),layout='constrained')
 w=np.array([1,2,10,100,1000])
+k=np.array([-20,-40,-20,-40])
