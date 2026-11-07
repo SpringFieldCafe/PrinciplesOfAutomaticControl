@@ -14,3 +14,4 @@ x.set(xlim=(.8,1350),ylim=(-65,55),xlabel='角频率 ω（rad/s）',ylabel='幅�
 x.set_xticks(w,w)
 x.axhline(0,color='#657487',lw=1)
 for a,b in zip(w,y): x.annotate(f'{b:.0f} dB',(a,b),xytext=(0,10),textcoords='offset points',ha='center',fontsize=10)
+for i,s in enumerate(k):x.annotate(str(s),(np.sqrt(w[i]*w[i+1]),np.mean(y[i:i+2])),xytext=(0,-20),textcoords='offset points',ha='center',color='#b54910',weight='bold')
