@@ -17,3 +17,4 @@ for a,b in zip(w,y): x.annotate(f'{b:.0f} dB',(a,b),xytext=(0,10),textcoords='of
 for i,s in enumerate(k):x.annotate(str(s),(np.sqrt(w[i]*w[i+1]),np.mean(y[i:i+2])),xytext=(0,-20),textcoords='offset points',ha='center',color='#b54910',weight='bold')
 x.set_title('练习 4    幅频渐近线（橙色数字为斜率，单位 dB/dec）',loc='left')
 sns.despine()
+f.savefig(Path(__file__).with_name('gain.png'),dpi=130)
