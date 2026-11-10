@@ -6,3 +6,4 @@ f,axs=plt.subplots(1,3,figsize=(14,5.6))
 f.subplots_adjust(left=.025,right=.975,top=.81,bottom=.17,wspace=.12)
 ink='#20374d';b='#007e88';r='#c55426';g='#687da0'
 f.text(.04,.91,'同一道题的三张图',fontsize=19,weight='bold',color=ink)
+f.text(.48,.91,r'$L(s)=250/[s(s+5)(s+15)]$',fontsize=16,color=ink)
