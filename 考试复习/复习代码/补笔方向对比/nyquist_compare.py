@@ -8,3 +8,4 @@ ink='#20374d';b='#007e88';r='#c55426';g='#687da0'
 f.text(.04,.91,'同一道题的三张图',fontsize=19,weight='bold',color=ink)
 f.text(.48,.91,r'$L(s)=250/[s(s+5)(s+15)]$',fontsize=16,color=ink)
 def arrow(z,u,c):
+ a.annotate('',(u.real,u.imag),(z.real,z.imag),arrowprops=dict(arrowstyle='-|>',color=c,mutation_scale=16,lw=1.7,shrinkA=0,shrinkB=0))
