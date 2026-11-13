@@ -14,3 +14,4 @@ def line(z,c,d='-',pos=[]):
  for p in pos:
   j=int(p*len(z));arrow(z[j-5],z[j+5],c)
 def label(x,y,s,c=ink):a.text(x,y,s,color=c,fontsize=11,ha='center',va='center')
+t=np.linspace(0,1,600)
