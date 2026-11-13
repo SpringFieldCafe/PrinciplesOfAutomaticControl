@@ -12,3 +12,4 @@ def arrow(z,u,c):
 def line(z,c,d='-',pos=[]):
  sns.lineplot(x=z.real,y=z.imag,sort=False,estimator=None,ax=a,color=c,lw=2.2,ls=d)
  for p in pos:
+  j=int(p*len(z));arrow(z[j-5],z[j+5],c)
