@@ -13,3 +13,4 @@ def line(z,c,d='-',pos=[]):
  sns.lineplot(x=z.real,y=z.imag,sort=False,estimator=None,ax=a,color=c,lw=2.2,ls=d)
  for p in pos:
   j=int(p*len(z));arrow(z[j-5],z[j+5],c)
+def label(x,y,s,c=ink):a.text(x,y,s,color=c,fontsize=11,ha='center',va='center')
