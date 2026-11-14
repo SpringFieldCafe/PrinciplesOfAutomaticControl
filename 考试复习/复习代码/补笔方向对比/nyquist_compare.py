@@ -16,3 +16,4 @@ def line(z,c,d='-',pos=[]):
 def label(x,y,s,c=ink):a.text(x,y,s,color=c,fontsize=11,ha='center',va='center')
 t=np.linspace(0,1,600)
 for i,a in enumerate(axs):
+ a.set(xlim=(-1.48,1.56),ylim=(-1.45,1.45),aspect='equal');a.axis('off')
