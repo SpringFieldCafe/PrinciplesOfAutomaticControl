@@ -23,3 +23,4 @@ for i,a in enumerate(axs):
  if not i:
   for k in [-1,1]:line(1j*(k*.82+(t-.5)*.72),b,'-',[.5])
   line(.46*np.exp(1j*np.pi*(t-.5)),r,'--',[.27,.74])
+  label(-.14,-.48,'A');label(.59,0.13,'B');label(-.14,.48,'C');label(-.63,.13,'原点极点');a.scatter(0,0,marker='x',color=ink)
