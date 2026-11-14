@@ -20,3 +20,4 @@ for i,a in enumerate(axs):
  a.set_title(['①  s 平面  ·  绕开原点','②  视频  ·  从 C 逆时针补笔','③  课件  ·  完整围线方向'][i],color=ink,fontsize=14)
  arrow(-1.42,1.42,ink);arrow(-1.34j,1.34j,ink)
  label(1.42,-.12,'σ' if not i else 'Re');label(-.16,1.32,'jω' if not i else 'Im')
+ if not i:
