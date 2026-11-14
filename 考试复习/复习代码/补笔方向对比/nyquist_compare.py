@@ -21,3 +21,4 @@ for i,a in enumerate(axs):
  arrow(-1.42,1.42,ink);arrow(-1.34j,1.34j,ink)
  label(1.42,-.12,'σ' if not i else 'Re');label(-.16,1.32,'jω' if not i else 'Im')
  if not i:
+  for k in [-1,1]:line(1j*(k*.82+(t-.5)*.72),b,'-',[.5])
