@@ -18,3 +18,4 @@ t=np.linspace(0,1,600)
 for i,a in enumerate(axs):
  a.set(xlim=(-1.48,1.56),ylim=(-1.45,1.45),aspect='equal');a.axis('off')
  a.set_title(['①  s 平面  ·  绕开原点','②  视频  ·  从 C 逆时针补笔','③  课件  ·  完整围线方向'][i],color=ink,fontsize=14)
+ arrow(-1.42,1.42,ink);arrow(-1.34j,1.34j,ink)
