@@ -25,3 +25,4 @@ for i,a in enumerate(axs):
   line(.46*np.exp(1j*np.pi*(t-.5)),r,'--',[.27,.74])
   label(-.14,-.48,'A');label(.59,0.13,'B');label(-.14,.48,'C');label(-.63,.13,'原点极点');a.scatter(0,0,marker='x',color=ink)
  else:
+  w=np.geomspace(.01,10000,600);s=1j*w;z=250/(s*(s+5)*(s+15))
