@@ -32,3 +32,4 @@ for i,a in enumerate(axs):
   label(.19,.12,'O');label(1.26,.14,'B',r)
   if i==2:
    line(z.conjugate()[::-1],g,'--',[.46,.63]);label(-1.04,1.26,'A  (0-)',g)
+  for k in ([-1] if i==1 else [1,-1]):
