@@ -34,3 +34,4 @@ for i,a in enumerate(axs):
    line(z.conjugate()[::-1],g,'--',[.46,.63]);label(-1.04,1.26,'A  (0-)',g)
   for k in ([-1] if i==1 else [1,-1]):
    line(-.889*(1-t)+1.14j*k,r,'--')
+  line(1.14*np.exp(1j*np.pi*((t-1)/2 if i==1 else .5-t)),r,'--',[.5] if i==1 else [.25,.75])
