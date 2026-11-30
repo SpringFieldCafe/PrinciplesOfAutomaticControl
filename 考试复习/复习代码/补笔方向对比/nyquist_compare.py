@@ -29,3 +29,4 @@ for i,a in enumerate(axs):
   z=z.real+1j*np.where(z.imag<0,1.14*z.imag/(.30+abs(z.imag)),.42*np.tanh(z.imag*35))
   line(z,b,'-',[.37,.57]);label(-1.04,-1.25,'C  (0+)',b)
   a.scatter([-1,-1/6],[0,0],color=ink,s=20);label(-1.1,.13,'−1');label(-.43,.105,'−1/6')
+  label(.19,.12,'O');label(1.26,.14,'B',r)
