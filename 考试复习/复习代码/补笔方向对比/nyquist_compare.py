@@ -31,3 +31,4 @@ for i,a in enumerate(axs):
   a.scatter([-1,-1/6],[0,0],color=ink,s=20);label(-1.1,.13,'−1');label(-.43,.105,'−1/6')
   label(.19,.12,'O');label(1.26,.14,'B',r)
   if i==2:
+   line(z.conjugate()[::-1],g,'--',[.46,.63]);label(-1.04,1.26,'A  (0-)',g)
