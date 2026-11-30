@@ -35,3 +35,4 @@ for i,a in enumerate(axs):
   for k in ([-1] if i==1 else [1,-1]):
    line(-.889*(1-t)+1.14j*k,r,'--')
   line(1.14*np.exp(1j*np.pi*((t-1)/2 if i==1 else .5-t)),r,'--',[.5] if i==1 else [.25,.75])
+ label(0,-1.43,['A → B → C   逆时针 180°','C → B   仅表示补笔顺序','A → B → C   顺时针 180°'][i],r)
