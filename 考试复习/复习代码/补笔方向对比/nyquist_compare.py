@@ -28,3 +28,4 @@ for i,a in enumerate(axs):
   w=np.geomspace(.01,10000,600);s=1j*w;z=250/(s*(s+5)*(s+15))
   z=z.real+1j*np.where(z.imag<0,1.14*z.imag/(.30+abs(z.imag)),.42*np.tanh(z.imag*35))
   line(z,b,'-',[.37,.57]);label(-1.04,-1.25,'C  (0+)',b)
+  a.scatter([-1,-1/6],[0,0],color=ink,s=20);label(-1.1,.13,'−1');label(-.43,.105,'−1/6')
