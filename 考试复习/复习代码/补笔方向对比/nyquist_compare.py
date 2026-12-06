@@ -38,3 +38,5 @@ for i,a in enumerate(axs):
  label(0,-1.43,['A → B → C   逆时针 180°','C → B   仅表示补笔顺序','A → B → C   顺时针 180°'][i],r)
 f.text(.05,.04,'示意图   |   纵向压缩无穷远处，放大原点附近。青色为正频率，灰蓝色为负频率，橙色为绕极点对应的弧段。',color=ink)
 for ext,dpi in [('png',170),('pdf',170),('small.png',78)]:f.savefig(OUT / ('nyquist_compare.'+ext),dpi=dpi)
+
+
