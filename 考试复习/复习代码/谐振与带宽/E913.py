@@ -12,3 +12,4 @@ for ax,x,y,label,c in [(a,11.726,7.966,'谐振峰 7.97 dB，频率 11.73','darko
  ax.axhline(y,ls=':',color=c)
  ax.axvline(x,ls='--',color=c)
  ax.scatter(x,y,color=c)
+ ax.text(1.1,y+(.6 if ax==a else 6),label,color=c)
