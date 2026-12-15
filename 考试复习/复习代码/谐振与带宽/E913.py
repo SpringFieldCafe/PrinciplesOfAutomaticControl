@@ -20,3 +20,4 @@ for ax in (a,b):
 a.axhline(0,color='gray',lw=.8)
 a.set_ylim(-24,13)
 a.set_ylabel('闭环幅值 (dB)')
+b.set_ylabel('闭环相位 (°)')
