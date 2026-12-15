@@ -19,3 +19,4 @@ for ax in (a,b):
  ax.grid(alpha=.15,which='both')
 a.axhline(0,color='gray',lw=.8)
 a.set_ylim(-24,13)
+a.set_ylabel('闭环幅值 (dB)')
