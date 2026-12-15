@@ -15,3 +15,4 @@ for ax,x,y,label,c in [(a,11.726,7.966,'谐振峰 7.97 dB，频率 11.73','darko
  ax.text(1.1,y+(.6 if ax==a else 6),label,color=c)
 for ax in (a,b):
  ax.set_xscale('log')
+ ax.set_xlim(1,50)
