@@ -10,3 +10,4 @@ a.plot(w,20*np.log10(abs(T)))
 b.plot(w,np.angle(T,deg=True))
 for ax,x,y,label,c in [(a,11.726,7.966,'谐振峰 7.97 dB，频率 11.73','darkorange'),(a,18.466,-3.01,'带宽 18.47','teal'),(b,12.247,-90,'自然频率 12.25','purple')]:
  ax.axhline(y,ls=':',color=c)
+ ax.axvline(x,ls='--',color=c)
